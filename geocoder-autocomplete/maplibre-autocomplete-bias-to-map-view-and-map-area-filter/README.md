@@ -125,6 +125,7 @@ How it works:
 
 ## Useful Links
 
+- Tutorial on dev.to: [Bias or Filter? Make Address Autocomplete Follow Your Map (MapLibre + JavaScript)](https://dev.to/geoapify-maps-api/bias-or-filter-make-address-autocomplete-follow-your-map-maplibre-javascript-43h9)
 - Geoapify API docs: [https://apidocs.geoapify.com/](https://apidocs.geoapify.com/)
 - CodePen demo: [https://codepen.io/editor/geoapify/pen/01a21239-82a1-76b0-8270-03856b09692b](https://codepen.io/editor/geoapify/pen/01a21239-82a1-76b0-8270-03856b09692b)
 - Geoapify CodePen profile: [https://codepen.io/geoapify](https://codepen.io/geoapify)
