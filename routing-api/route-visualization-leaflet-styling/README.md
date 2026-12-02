@@ -31,7 +31,7 @@ Interactive route visualization demo with real-time styling controls for route c
 
 ## Screenshot
 
-![Route Styling Screenshot](./screenshots/route-visualization-leaflet-styling-screenshot.png)
+![Route Styling Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/routing-api/route-visualization-leaflet-styling/screenshots/route-visualization-leaflet-styling-screenshot.png)
 
 ## Quick Start
 

@@ -21,7 +21,7 @@ It opens on Boston Common, Massachusetts, with a 3 km radius: 25 ZIP code areas.
 
 ## Screenshot
 
-![Map of central Boston with a dashed 3 km circle around Boston Common filled with 25 colored ZIP code areas, each labeled with its code, and a panel with the counts, the credits and the ZIP code list](./screenshots/draw-zip-codes-in-a-circle-on-a-map-screenshot.png)
+![Map of central Boston with a dashed 3 km circle around Boston Common filled with 25 colored ZIP code areas, each labeled with its code, and a panel with the counts, the credits and the ZIP code list](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/postcode-api/draw-zip-codes-in-a-circle-on-a-map/screenshots/draw-zip-codes-in-a-circle-on-a-map-screenshot.png)
 
 ## Quick Start
 

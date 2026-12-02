@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Drive-Time Map in 1-Minute Isoline Bands - Geoapify</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css" />
+  <link rel="stylesheet" href="./style.css" inline />
+</head>
+
+<body>
+  <main class="app">
+    <aside class="left-panel">
+      <h1>Drive-time map in 1-minute bands</h1>
+      <p>
+        How far can you drive from one point in 1, 2, 3 … 30 minutes? The Isoline API returns one area per
+        range and takes up to 10 ranges per request, so 30 one-minute bands come from 3 requests.
+        Click the map to move the starting point.
+      </p>
+
+      <div class="legend">
+        <div class="legend-bar" id="legend-bar"></div>
+        <div class="legend-ticks"><span>0</span><span>10</span><span>20</span><span>30 min</span></div>
+      </div>
+
+      <dl id="stats" class="stats"></dl>
+      <p id="status" class="status">Calculating isolines…</p>
+    </aside>
+
+    <section class="right-panel">
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+  <script src="./script.js" inline></script>
+</body>
+
+</html>

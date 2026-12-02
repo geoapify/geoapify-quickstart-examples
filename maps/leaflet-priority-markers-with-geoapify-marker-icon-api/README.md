@@ -30,7 +30,7 @@ Use this pattern for incident severity maps, delivery or service priority dashbo
 
 ## Screenshot
 
-![Leaflet map with color-coded Geoapify priority flag markers and a synchronized marker list](./screenshots/leaflet-priority-markers-with-geoapify-marker-icon-api-screenshot.png)
+![Leaflet map with color-coded Geoapify priority flag markers and a synchronized marker list](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/leaflet-priority-markers-with-geoapify-marker-icon-api/screenshots/leaflet-priority-markers-with-geoapify-marker-icon-api-screenshot.png)
 
 ## Quick Start
 

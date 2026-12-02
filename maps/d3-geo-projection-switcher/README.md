@@ -18,7 +18,7 @@ D3 Geo projects spherical vector geometry; it is not an arbitrary EPSG coordinat
 
 ## Screenshot
 
-![D3 Geo projection explorer displaying Natural Earth country boundaries with the Equal Earth projection](./screenshots/d3-geo-projection-switcher-equal-earth-screenshot.png)
+![D3 Geo projection explorer displaying Natural Earth country boundaries with the Equal Earth projection](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/d3-geo-projection-switcher/screenshots/d3-geo-projection-switcher-equal-earth-screenshot.png)
 
 ## Projection Catalog
 

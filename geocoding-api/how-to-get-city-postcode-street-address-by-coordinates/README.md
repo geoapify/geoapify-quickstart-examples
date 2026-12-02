@@ -35,7 +35,7 @@ Click on the map to run Geoapify reverse geocoding and inspect what was requeste
 
 ## Screenshot
 
-![How To Get City Postcode Street Address By Coordinates Screenshot](./screenshots/how-to-get-city-postcode-street-address-by-coordinates-screenshot.png)
+![How To Get City Postcode Street Address By Coordinates Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoding-api/how-to-get-city-postcode-street-address-by-coordinates/screenshots/how-to-get-city-postcode-street-address-by-coordinates-screenshot.png)
 
 ## Quick Start
 

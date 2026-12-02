@@ -24,7 +24,7 @@ Geocode a large list of addresses with controlled request throughput, live progr
 
 ## Screenshot
 
-![Geocode List Of Addresses With Request Rate Limiter Screenshot](./screenshots/geocode-list-of-addresses-with-request-rate-limiter-screenshot.png)
+![Geocode List Of Addresses With Request Rate Limiter Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoding-api/geocode-list-of-addresses-with-request-rate-limiter/screenshots/geocode-list-of-addresses-with-request-rate-limiter-screenshot.png)
 
 ## Quick Start
 

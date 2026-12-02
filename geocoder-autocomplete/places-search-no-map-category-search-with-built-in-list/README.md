@@ -30,7 +30,7 @@ Search for places by category using the built-in places list UI without a map co
 
 ## Screenshot
 
-![Places Search Screenshot](./screenshots/places-search-no-map-category-search-with-built-in-list-screenshot.png)
+![Places Search Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoder-autocomplete/places-search-no-map-category-search-with-built-in-list/screenshots/places-search-no-map-category-search-with-built-in-list-screenshot.png)
 
 ## Quick Start
 

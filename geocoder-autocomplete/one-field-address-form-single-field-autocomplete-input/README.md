@@ -31,7 +31,7 @@ A streamlined address input using Geoapify Geocoder Autocomplete that auto-fills
 
 ## Screenshot
 
-![One-Field Address Form Screenshot](./screenshots/one-field-address-form-single-field-autocomplete-input-screenshot.png)
+![One-Field Address Form Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoder-autocomplete/one-field-address-form-single-field-autocomplete-input/screenshots/one-field-address-form-single-field-autocomplete-input-screenshot.png)
 
 ## Quick Start
 

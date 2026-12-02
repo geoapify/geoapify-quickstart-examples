@@ -27,7 +27,7 @@ To get the current elevation, get coordinates from the browser Geolocation API o
 
 ## Screenshot
 
-![What Is My Current Elevation Screenshot](./screenshots/what-is-my-current-elevation-tool-screenshot.png)
+![What Is My Current Elevation Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/elevation-api/what-is-my-current-elevation-tool/screenshots/what-is-my-current-elevation-tool-screenshot.png)
 
 ## Quick Start
 

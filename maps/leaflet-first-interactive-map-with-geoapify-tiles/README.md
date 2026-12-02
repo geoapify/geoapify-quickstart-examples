@@ -31,7 +31,7 @@ Build your first interactive web map using Leaflet and Geoapify raster tiles, wi
 
 ## Screenshot
 
-![Leaflet First Interactive Map Screenshot](./screenshots/leaflet-first-interactive-map-with-geoapify-tiles-screenshot.png)
+![Leaflet First Interactive Map Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/leaflet-first-interactive-map-with-geoapify-tiles/screenshots/leaflet-first-interactive-map-with-geoapify-tiles-screenshot.png)
 
 ## Quick Start
 

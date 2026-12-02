@@ -19,7 +19,7 @@ How it works:
 
 ## Screenshot
 
-![MapLibre GL map of downtown Chicago with Geoapify pin markers placed exactly on red location dots, and a panel with marker shape, shadow, and Icon-Anchor header values](./screenshots/maplibre-marker-icon-api-shadows-and-anchor-headers-screenshot.png)
+![MapLibre GL map of downtown Chicago with Geoapify pin markers placed exactly on red location dots, and a panel with marker shape, shadow, and Icon-Anchor header values](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/maplibre-marker-icon-api-shadows-and-anchor-headers/screenshots/maplibre-marker-icon-api-shadows-and-anchor-headers-screenshot.png)
 
 ## Quick Start
 

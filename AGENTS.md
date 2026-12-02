@@ -12,6 +12,7 @@
 - Use `geocoding-api/README.md` as the README structure template when creating API folder index documentation.
 - README code samples should be based on the project source code, but simplified for documentation readability.
 - Use relative paths for README links to files in the current example folder, for example `./src/index.html` or `./src/script.js`.
+- Images (screenshots) are the exception: use absolute URLs, `https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/<category>/<example-slug>/screenshots/<file>`, so they also show outside GitHub (npm, dev.to, search results).
 - Use absolute links for external resources, product pages, documentation, demos, and repository-wide related examples when needed.
 - Prefer a concise `## Overview` instead of separate repetitive `Quick Summary`, `What This Example Includes`, and `Use Cases` sections.
 - Add `## Live Demo` when a CodePen or hosted demo exists.

@@ -28,7 +28,7 @@ The sample requests the route with `details=elevation` once, so switching the so
 
 ## Screenshot
 
-![Bike route up Lookout Mountain in Golden, Colorado, sampled every 100 meters, with an elevation profile chart from 1,801 m to 2,228 m](./screenshots/route-elevation-profile-fixed-interval-screenshot.png)
+![Bike route up Lookout Mountain in Golden, Colorado, sampled every 100 meters, with an elevation profile chart from 1,801 m to 2,228 m](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/elevation-api/route-elevation-profile-fixed-interval/screenshots/route-elevation-profile-fixed-interval-screenshot.png)
 
 ## Quick Start
 

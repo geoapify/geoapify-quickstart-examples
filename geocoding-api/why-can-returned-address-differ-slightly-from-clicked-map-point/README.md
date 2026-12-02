@@ -15,7 +15,7 @@ Click on the map to compare the clicked coordinates with the coordinates returne
 
 ## Screenshot
 
-![Returned Address Can Differ Slightly From Clicked Map Point](./screenshots/why-can-returned-address-differ-slightly-from-clicked-map-point-screenshot.png)
+![Returned Address Can Differ Slightly From Clicked Map Point](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoding-api/why-can-returned-address-differ-slightly-from-clicked-map-point/screenshots/why-can-returned-address-differ-slightly-from-clicked-map-point-screenshot.png)
 
 ## What This Example Includes
 

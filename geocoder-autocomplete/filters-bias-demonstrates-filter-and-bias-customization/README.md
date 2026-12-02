@@ -32,7 +32,7 @@ Demonstrate country filtering and proximity bias to customize autocomplete searc
 
 ## Screenshot
 
-![Filters and Bias Screenshot](./screenshots/filters-bias-demonstrates-filter-and-bias-customization-screenshot.png)
+![Filters and Bias Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoder-autocomplete/filters-bias-demonstrates-filter-and-bias-customization/screenshots/filters-bias-demonstrates-filter-and-bias-customization-screenshot.png)
 
 ## Quick Start
 

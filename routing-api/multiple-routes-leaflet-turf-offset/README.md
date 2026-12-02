@@ -31,7 +31,7 @@ Display multiple routes with geometric offset using Turf.js lineOffset for real-
 
 ## Screenshot
 
-![Multiple Routes Turf Screenshot](./screenshots/multiple-routes-leaflet-turf-offset-screenshot.png)
+![Multiple Routes Turf Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/routing-api/multiple-routes-leaflet-turf-offset/screenshots/multiple-routes-leaflet-turf-offset-screenshot.png)
 
 ## Quick Start
 

@@ -22,7 +22,7 @@ How it works:
 
 ## Screenshot
 
-![MapLibre map of the United States with five numbered markers for towns named Springfield returned by the Geoapify Geocoding API, next to a panel with No filter, Bias near a point and Filter by map view modes, the API call and the result list](./screenshots/maplibre-same-name-different-places-filter-and-bias-screenshot.png)
+![MapLibre map of the United States with five numbered markers for towns named Springfield returned by the Geoapify Geocoding API, next to a panel with No filter, Bias near a point and Filter by map view modes, the API call and the result list](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoding-api/maplibre-same-name-different-places-filter-and-bias/screenshots/maplibre-same-name-different-places-filter-and-bias-screenshot.png)
 
 ## Quick Start
 

@@ -26,7 +26,7 @@ Build a Geoapify Geocoding API request from UI fields, send it, and inspect the 
 
 ## Screenshot
 
-![Simple Geocoding Request Screenshot](./screenshots/simple-geocoding-request-screenshot.png)
+![Simple Geocoding Request Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoding-api/simple-geocoding-request/screenshots/simple-geocoding-request-screenshot.png)
 
 ## Quick Start
 

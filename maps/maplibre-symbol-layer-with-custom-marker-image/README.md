@@ -19,7 +19,7 @@ How it works:
 
 ## Screenshot
 
-![MapLibre GL map of central Vienna with six pink coffee-cup pin markers drawn by a symbol layer, a popup for Café Prückel, and a panel with the Icon-* header values](./screenshots/maplibre-symbol-layer-with-custom-marker-image-screenshot.png)
+![MapLibre GL map of central Vienna with six pink coffee-cup pin markers drawn by a symbol layer, a popup for Café Prückel, and a panel with the Icon-* header values](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/maplibre-symbol-layer-with-custom-marker-image/screenshots/maplibre-symbol-layer-with-custom-marker-image-screenshot.png)
 
 ## Quick Start
 

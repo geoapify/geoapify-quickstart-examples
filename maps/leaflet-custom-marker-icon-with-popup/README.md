@@ -19,7 +19,7 @@ How it works:
 
 ## Screenshot
 
-![Leaflet map of Munich with three Geoapify pin markers for the zoo, Marienplatz, and the Chinesischer Turm, and a panel with the Icon-Width, Icon-Height, and Icon-Anchor header values](./screenshots/leaflet-custom-marker-icon-with-popup-screenshot.png)
+![Leaflet map of Munich with three Geoapify pin markers for the zoo, Marienplatz, and the Chinesischer Turm, and a panel with the Icon-Width, Icon-Height, and Icon-Anchor header values](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/leaflet-custom-marker-icon-with-popup/screenshots/leaflet-custom-marker-icon-with-popup-screenshot.png)
 
 ## Quick Start
 

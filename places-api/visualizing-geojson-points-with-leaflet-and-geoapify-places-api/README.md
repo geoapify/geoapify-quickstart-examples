@@ -31,7 +31,7 @@ Fetch places by category from Geoapify Places API and display them as markers on
 
 ## Screenshot
 
-![Places GeoJSON Points Screenshot](./screenshots/visualizing-geojson-points-with-leaflet-and-geoapify-places-api-screenshot.png)
+![Places GeoJSON Points Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/places-api/visualizing-geojson-points-with-leaflet-and-geoapify-places-api/screenshots/visualizing-geojson-points-with-leaflet-and-geoapify-places-api-screenshot.png)
 
 ## Quick Start
 

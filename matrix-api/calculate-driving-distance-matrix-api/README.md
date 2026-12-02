@@ -19,7 +19,7 @@ The app supports same-list source-to-source matrices, optional separate destinat
 
 ## Screenshot
 
-![Driving distance matrix with source and destination markers on a MapLibre map](./screenshots/calculate-driving-distance-matrix-api-screenshot.png)
+![Driving distance matrix with source and destination markers on a MapLibre map](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/matrix-api/calculate-driving-distance-matrix-api/screenshots/calculate-driving-distance-matrix-api-screenshot.png)
 
 ## Quick Start
 

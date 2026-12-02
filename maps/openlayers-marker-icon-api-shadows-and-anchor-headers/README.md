@@ -19,7 +19,7 @@ How it works:
 
 ## Screenshot
 
-![OpenLayers map of downtown Chicago with Geoapify pin markers placed exactly on red location dots, and a panel with marker shape, shadow, and Icon-Anchor header values](./screenshots/openlayers-marker-icon-api-shadows-and-anchor-headers-screenshot.png)
+![OpenLayers map of downtown Chicago with Geoapify pin markers placed exactly on red location dots, and a panel with marker shape, shadow, and Icon-Anchor header values](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/openlayers-marker-icon-api-shadows-and-anchor-headers/screenshots/openlayers-marker-icon-api-shadows-and-anchor-headers-screenshot.png)
 
 ## Quick Start
 

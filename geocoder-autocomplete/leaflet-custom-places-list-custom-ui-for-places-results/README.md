@@ -32,7 +32,7 @@ Create a custom places list UI with your own styling while using Geocoder Autoco
 
 ## Screenshot
 
-![Custom Places List Screenshot](./screenshots/leaflet-custom-places-list-custom-ui-for-places-results-screenshot.png)
+![Custom Places List Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoder-autocomplete/leaflet-custom-places-list-custom-ui-for-places-results/screenshots/leaflet-custom-places-list-custom-ui-for-places-results-screenshot.png)
 
 ## Quick Start
 

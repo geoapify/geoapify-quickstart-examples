@@ -14,7 +14,7 @@ The projection selector includes global CRSs for comparing common world-map dist
 
 ## Screenshot
 
-![OpenLayers projection switcher displaying Geoapify raster tiles in the Web Mercator view](./screenshots/openlayers-geoapify-map-projection-switcher-screenshot.png)
+![OpenLayers projection switcher displaying Geoapify raster tiles in the Web Mercator view](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/openlayers-geoapify-map-projection-switcher/screenshots/openlayers-geoapify-map-projection-switcher-screenshot.png)
 
 ## Projection Catalog
 

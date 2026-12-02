@@ -32,7 +32,7 @@ Full-featured address entry with autocomplete, interactive Leaflet map, browser 
 
 ## Screenshot
 
-![Address Form Map Screenshot](./screenshots/address-form-map-combined-address-search-with-interactive-map-screenshot.png)
+![Address Form Map Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoder-autocomplete/address-form-map-combined-address-search-with-interactive-map/screenshots/address-form-map-combined-address-search-with-interactive-map-screenshot.png)
 
 ## Quick Start
 

@@ -15,7 +15,7 @@ Fill city and state from a US ZIP code in a checkout form. The ZIP field suggest
 
 ## Screenshot
 
-![ZIP code autofill form: ZIP 98103 picked, City Seattle and State WA filled in, street 3601 Fremont Ave N typed, and the address check showing "Looks good" with confidence 1.00 for the address, street and city](./screenshots/zip-code-autofill-city-and-state-from-zip-screenshot.png)
+![ZIP code autofill form: ZIP 98103 picked, City Seattle and State WA filled in, street 3601 Fremont Ave N typed, and the address check showing "Looks good" with confidence 1.00 for the address, street and city](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoder-autocomplete/zip-code-autofill-city-and-state-from-zip/screenshots/zip-code-autofill-city-and-state-from-zip-screenshot.png)
 
 ## Quick Start
 

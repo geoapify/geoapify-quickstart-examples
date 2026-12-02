@@ -17,7 +17,7 @@ The same component works in a Vite or Vue CLI project: install the library with 
 
 ## Screenshot
 
-![Vue 3 address autocomplete component: the Empire State Building address selected and the street, house number, postcode, city, state and country fields filled in](./screenshots/vue-address-autocomplete-component-fills-address-form-screenshot.png)
+![Vue 3 address autocomplete component: the Empire State Building address selected and the street, house number, postcode, city, state and country fields filled in](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoder-autocomplete/vue-address-autocomplete-component-fills-address-form/screenshots/vue-address-autocomplete-component-fills-address-form-screenshot.png)
 
 ## Quick Start
 

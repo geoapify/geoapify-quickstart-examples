@@ -31,7 +31,7 @@ Fetch routes from Geoapify Routing API and render them on a Leaflet map with tur
 
 ## Screenshot
 
-![Route Visualization Screenshot](./screenshots/visualizing-geojson-routes-with-leaflet-and-geoapify-routing-api-screenshot.png)
+![Route Visualization Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/routing-api/visualizing-geojson-routes-with-leaflet-and-geoapify-routing-api/screenshots/visualizing-geojson-routes-with-leaflet-and-geoapify-routing-api-screenshot.png)
 
 ## Quick Start
 

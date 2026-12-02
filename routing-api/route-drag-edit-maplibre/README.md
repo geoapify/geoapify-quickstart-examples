@@ -32,7 +32,7 @@ Interactive route editing demo using MapLibre GL JS where you can add via points
 
 ## Screenshot
 
-![Route Drag Edit MapLibre Screenshot](./screenshots/route-drag-edit-maplibre-screenshot.png)
+![Route Drag Edit MapLibre Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/routing-api/route-drag-edit-maplibre/screenshots/route-drag-edit-maplibre-screenshot.png)
 
 ## Quick Start
 

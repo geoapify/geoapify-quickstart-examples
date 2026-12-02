@@ -24,7 +24,7 @@ Why the fields stay editable: an IP address gives an approximate location, and t
 
 ## Screenshot
 
-![Checkout form with country, phone country code and currency pre-filled from the visitor's IP address by the Geoapify IP Geolocation API](./screenshots/prefill-country-phone-currency-form-by-ip-screenshot.png)
+![Checkout form with country, phone country code and currency pre-filled from the visitor's IP address by the Geoapify IP Geolocation API](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/ip-geolocation-api/prefill-country-phone-currency-form-by-ip/screenshots/prefill-country-phone-currency-form-by-ip-screenshot.png)
 
 ## Quick Start
 

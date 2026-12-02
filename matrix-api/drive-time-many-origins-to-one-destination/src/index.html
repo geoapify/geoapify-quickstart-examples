@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Drive Time from Many Origins to One Destination on a Map - Geoapify</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css" />
+  <link rel="stylesheet" href="./style.css" inline />
+</head>
+
+<body>
+  <main class="app">
+    <aside class="left-panel">
+      <h1>Drive time from many origins to one destination</h1>
+      <p>
+        Cities, towns and neighbourhoods around Denver from the Places API, and one destination. A single Route Matrix API request returns the drive time from every origin. Click a dot for its route, click the map to move the destination.
+      </p>
+
+      <label class="field" for="origins-select">Origins</label>
+      <select id="origins-select">
+        <option value="cities" selected>Cities and towns</option>
+        <option value="villages">+ villages and suburbs</option>
+        <option value="neighbourhoods">+ neighbourhoods (~350, slower)</option>
+      </select>
+
+      <div class="legend">
+        <div class="legend-bar" id="legend-bar"></div>
+        <div class="legend-ticks"><span>0</span><span>10</span><span>20</span><span>30+ min</span></div>
+        <div class="legend-no-route"><span class="swatch"></span>No route</div>
+      </div>
+
+      <dl id="stats" class="stats"></dl>
+      <p id="status" class="status">Loading origins…</p>
+    </aside>
+
+    <section class="right-panel">
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+  <script src="./script.js" inline></script>
+</body>
+
+</html>

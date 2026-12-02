@@ -33,7 +33,7 @@ Search for places by multiple categories on map pan/zoom with toggle buttons, ra
 
 ## Screenshot
 
-![Places Category Search Screenshot](./screenshots/leaflet-demo-geoapify-places-api-category-search-with-dynamic-markers-screenshot.png)
+![Places Category Search Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/places-api/leaflet-demo-geoapify-places-api-category-search-with-dynamic-markers/screenshots/leaflet-demo-geoapify-places-api-category-search-with-dynamic-markers-screenshot.png)
 
 ## Quick Start
 

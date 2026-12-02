@@ -28,7 +28,7 @@ A minimal starter that shows how to render a Geoapify vector map in MapLibre GL 
 
 ## Screenshot
 
-![MapLibre + Geoapify Map Tiles Starter Screenshot](./screenshots/maplibre-geoapify-map-tiles-starter-screenshot.png)
+![MapLibre + Geoapify Map Tiles Starter Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/maplibre-geoapify-map-tiles-starter/screenshots/maplibre-geoapify-map-tiles-starter-screenshot.png)
 
 ## Quick Start
 

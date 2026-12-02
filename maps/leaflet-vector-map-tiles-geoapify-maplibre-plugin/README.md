@@ -29,7 +29,7 @@ Use Geoapify vector tiles in Leaflet via the maplibre-gl-leaflet plugin for smoo
 
 ## Screenshot
 
-![Leaflet Vector Map Tiles Screenshot](./screenshots/leaflet-vector-map-tiles-geoapify-maplibre-plugin-screenshot.png)
+![Leaflet Vector Map Tiles Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/leaflet-vector-map-tiles-geoapify-maplibre-plugin/screenshots/leaflet-vector-map-tiles-geoapify-maplibre-plugin-screenshot.png)
 
 ## Quick Start
 

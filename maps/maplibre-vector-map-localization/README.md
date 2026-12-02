@@ -33,7 +33,7 @@ Concept: load the active style, iterate its `symbol` layers, and replace each la
 
 ## Screenshot
 
-![MapLibre Vector Map Localization Screenshot](./screenshots/maplibre-vector-map-localization-screenshot.png)
+![MapLibre Vector Map Localization Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/maplibre-vector-map-localization/screenshots/maplibre-vector-map-localization-screenshot.png)
 
 ## Quick Start
 

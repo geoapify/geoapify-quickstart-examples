@@ -23,7 +23,7 @@ Make address autocomplete follow the map. In this [MapLibre GL](https://maplibre
 
 ## Screenshot
 
-![Map of downtown Seattle with the "Only in this map area" switch on: typing Broadway lists five results on Broadway East, Capitol Hill, all inside the visible map](./screenshots/maplibre-autocomplete-bias-to-map-view-and-map-area-filter-screenshot.png)
+![Map of downtown Seattle with the "Only in this map area" switch on: typing Broadway lists five results on Broadway East, Capitol Hill, all inside the visible map](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoder-autocomplete/maplibre-autocomplete-bias-to-map-view-and-map-area-filter/screenshots/maplibre-autocomplete-bias-to-map-view-and-map-area-filter-screenshot.png)
 
 ## Quick Start
 

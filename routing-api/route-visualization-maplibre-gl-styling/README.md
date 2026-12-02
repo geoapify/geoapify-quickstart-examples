@@ -31,7 +31,7 @@ Interactive route visualization demo with real-time styling controls using MapLi
 
 ## Screenshot
 
-![Route Styling MapLibre Screenshot](./screenshots/route-visualization-maplibre-gl-styling-screenshot.png)
+![Route Styling MapLibre Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/routing-api/route-visualization-maplibre-gl-styling/screenshots/route-visualization-maplibre-gl-styling-screenshot.png)
 
 ## Quick Start
 

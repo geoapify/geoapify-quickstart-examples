@@ -32,7 +32,7 @@ Interactive route editing demo where you can add via points by hovering and drag
 
 ## Screenshot
 
-![Route Drag Edit Leaflet Screenshot](./screenshots/route-drag-edit-leaflet-screenshot.png)
+![Route Drag Edit Leaflet Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/routing-api/route-drag-edit-leaflet/screenshots/route-drag-edit-leaflet-screenshot.png)
 
 ## Quick Start
 

@@ -19,7 +19,7 @@ How it works:
 
 ## Screenshot
 
-![MapLibre GL map of Zürich with Geoapify pin markers for the airport, the main station, and Uetliberg, a popup above the station marker, and a panel with the Icon-* header values and the last marker event](./screenshots/maplibre-custom-html-markers-popups-and-events-screenshot.png)
+![MapLibre GL map of Zürich with Geoapify pin markers for the airport, the main station, and Uetliberg, a popup above the station marker, and a panel with the Icon-* header values and the last marker event](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/maplibre-custom-html-markers-popups-and-events/screenshots/maplibre-custom-html-markers-popups-and-events-screenshot.png)
 
 ## Quick Start
 

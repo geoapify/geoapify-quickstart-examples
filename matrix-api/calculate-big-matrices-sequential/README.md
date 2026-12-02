@@ -34,7 +34,7 @@ Process large Geoapify Route Matrix inputs by splitting them into smaller API re
 
 ## Screenshot
 
-![Process Large Route Matrices with Sequential API Calls Screenshot](./screenshots/calculate-big-matrices-sequential-screenshot.png)
+![Process Large Route Matrices with Sequential API Calls Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/matrix-api/calculate-big-matrices-sequential/screenshots/calculate-big-matrices-sequential-screenshot.png)
 
 ## Quick Start
 

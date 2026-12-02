@@ -23,7 +23,7 @@ IP geolocation is approximate, usually at city level. An IP address doesn't give
 
 ## Screenshot
 
-![MapLibre map centered on the visitor's approximate city-level location detected by IP with the Geoapify IP Geolocation API](./screenshots/maplibre-center-map-on-visitor-location-by-ip-screenshot.png)
+![MapLibre map centered on the visitor's approximate city-level location detected by IP with the Geoapify IP Geolocation API](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/ip-geolocation-api/maplibre-center-map-on-visitor-location-by-ip/screenshots/maplibre-center-map-on-visitor-location-by-ip-screenshot.png)
 
 ## Quick Start
 

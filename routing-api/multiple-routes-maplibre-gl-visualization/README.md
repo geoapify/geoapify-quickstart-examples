@@ -31,7 +31,7 @@ Display multiple routes from different origins using MapLibre GL's line-offset p
 
 ## Screenshot
 
-![Multiple Routes MapLibre Screenshot](./screenshots/multiple-routes-maplibre-gl-visualization-screenshot.png)
+![Multiple Routes MapLibre Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/routing-api/multiple-routes-maplibre-gl-visualization/screenshots/multiple-routes-maplibre-gl-visualization-screenshot.png)
 
 ## Quick Start
 

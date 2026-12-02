@@ -19,7 +19,7 @@ This browser-based example organizes timezone lookup into four user tasks:
 
 ## Screenshot
 
-![IANA timezone and DST explorer showing a map-based coordinate lookup and timezone metadata](./screenshots/interactive-iana-timezone-dst-explorer-screenshot.png)
+![IANA timezone and DST explorer showing a map-based coordinate lookup and timezone metadata](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/timezones/interactive-iana-timezone-dst-explorer/screenshots/interactive-iana-timezone-dst-explorer-screenshot.png)
 
 ## Quick Start
 

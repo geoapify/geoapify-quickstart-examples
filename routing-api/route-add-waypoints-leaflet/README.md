@@ -15,7 +15,7 @@ This example focuses on the [`@geoapify/route-waypoint-selector`](https://www.np
 
 ## Screenshot
 
-![Add Route Waypoints Screenshot](./screenshots/route-add-waypoints-leaflet-screenshot.png)
+![Add Route Waypoints Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/routing-api/route-add-waypoints-leaflet/screenshots/route-add-waypoints-leaflet-screenshot.png)
 
 ## What This Example Includes
 

@@ -29,7 +29,7 @@ A minimal Leaflet map using Geoapify OSM raster tiles with retina support.
 
 ## Screenshot
 
-![Leaflet Map with OSM Tiles Screenshot](./screenshots/leaflet-map-with-osm-map-tiles-by-geoapify-screenshot.png)
+![Leaflet Map with OSM Tiles Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/leaflet-map-with-osm-map-tiles-by-geoapify/screenshots/leaflet-map-with-osm-map-tiles-by-geoapify-screenshot.png)
 
 ## Quick Start
 

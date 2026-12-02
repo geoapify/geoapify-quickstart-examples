@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
-[![Geoapify quickstart examples: radius circle vs drive-distance area, isochrones, routes, city boundaries, elevation, marker icons, EV chargers and seasonal map styles on interactive maps](./screenshots/geoapify-quickstart-examples.jpg)](#-examples-by-category)
+[![Geoapify quickstart examples: radius circle vs drive-distance area, isochrones, routes, city boundaries, elevation, marker icons, EV chargers and seasonal map styles on interactive maps](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/screenshots/geoapify-quickstart-examples.jpg)](#-examples-by-category)
 
 Ready-to-run code examples for **Geoapify Location Platform APIs**. Simple, frontend-focused demos that you can download and run immediately. Perfect for learning and prototyping.
 
@@ -80,7 +80,7 @@ Route calculation, visualization, and interactive routing features.
 | [Route Drag & Edit - MapLibre](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/routing-api/route-drag-edit-maplibre) | Drag waypoints to recalculate route | MapLibre GL | Routing API |
 | [Visualize GeoJSON Routes](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/routing-api/visualizing-geojson-routes-with-leaflet-and-geoapify-routing-api) | Routes on map | Leaflet | Routing API |
 
-### ⏱️ Isoline API (3 examples)
+### ⏱️ Isoline API (4 examples)
 
 Travel time and distance isolines (isochrones), including GeoJSON polygon visualization.
 
@@ -89,6 +89,7 @@ Travel time and distance isolines (isochrones), including GeoJSON polygon visual
 | [Multi-Range Isochrones](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/isoline-api/geoapify-isoline-api-maplibre-gl-multi-range-isochrones-with-toggle-ranges) | Toggle multiple isoline ranges | MapLibre GL | Isoline API |
 | [Visualize GeoJSON Polygons](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/isoline-api/visualizing-geojson-polygons-with-leaflet-and-geoapify-isoline-api) | Isoline polygons on map | Leaflet | Isoline API |
 | [Radius Circle vs Drive-Distance Area](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/isoline-api/radius-circle-vs-drive-distance-area) | Radius circle and isodistance for the same distance | MapLibre GL | Isoline API |
+| [Drive-Time Map in 1-Minute Isoline Bands](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/isoline-api/drive-time-map-one-minute-isoline-bands) | 30 one-minute isochrone bands from three requests of 10 ranges | MapLibre GL | Isoline API, Map Tiles |
 
 ### ⛰️ Elevation API (3 examples)
 
@@ -151,7 +152,7 @@ List postcodes and ZIP codes in an area and draw their shapes.
 |---------|-------------|---------|------|
 | [Draw Every ZIP Code in a Circle](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/postcode-api/draw-zip-codes-in-a-circle-on-a-map) | Click the map to draw a circle and color every ZIP code area that reaches into it | MapLibre GL | Postcode API, Map Tiles |
 
-### 🔢 Matrix API (2 examples)
+### 🔢 Matrix API (3 examples)
 
 Large route matrix processing with request splitting, sequential execution, merge, and progress/error reporting.
 
@@ -159,6 +160,7 @@ Large route matrix processing with request splitting, sequential execution, merg
 |---------|-------------|---------|------|
 | [Calculate Driving Distance Matrix](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/matrix-api/calculate-driving-distance-matrix-api) | Calculate driving distances and travel times between multiple locations with address autocomplete and map-click reverse geocoding | MapLibre GL | Route Matrix API, Geocoding API, Map Marker API, Map Tiles |
 | [Process Large Route Matrices with Sequential API Calls](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/matrix-api/calculate-big-matrices-sequential) | Split large matrix input into API-sized sub-matrices, send sequential Route Matrix requests, merge results, and export JSON | JavaScript | Route Matrix API |
+| [Drive Time from Many Origins to One Destination](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/matrix-api/drive-time-many-origins-to-one-destination) | Drive time from up to 1,000 places to one destination in one request, dots colored by minutes, click a dot for its route | MapLibre GL | Route Matrix API, Places API, Routing API, Map Tiles |
 
 ### 🔍 Geocoder & Autocomplete (13 examples)
 

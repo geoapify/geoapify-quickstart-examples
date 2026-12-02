@@ -31,7 +31,7 @@ Display multiple routes with pixel-based offset using the leaflet-polylineoffset
 
 ## Screenshot
 
-![Multiple Routes Polylineoffset Screenshot](./screenshots/multiple-routes-leaflet-polylineoffset-screenshot.png)
+![Multiple Routes Polylineoffset Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/routing-api/multiple-routes-leaflet-polylineoffset/screenshots/multiple-routes-leaflet-polylineoffset-screenshot.png)
 
 ## Quick Start
 

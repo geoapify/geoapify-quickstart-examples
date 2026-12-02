@@ -19,7 +19,7 @@ It opens on downtown Memphis, Tennessee, with 5 miles (8,047 m). The circle cove
 
 ## Screenshot
 
-![Map of downtown Memphis, Tennessee, with a dashed orange 5-mile radius circle and the purple Isoline API drive-distance area for 8,047 meters, which crosses the Mississippi River only along the bridges](./screenshots/radius-circle-vs-drive-distance-area-screenshot.png)
+![Map of downtown Memphis, Tennessee, with a dashed orange 5-mile radius circle and the purple Isoline API drive-distance area for 8,047 meters, which crosses the Mississippi River only along the bridges](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/isoline-api/radius-circle-vs-drive-distance-area/screenshots/radius-circle-vs-drive-distance-area-screenshot.png)
 
 ## Quick Start
 

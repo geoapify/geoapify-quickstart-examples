@@ -22,7 +22,7 @@ How it works:
 
 ## Screenshot
 
-![MapLibre map of downtown Seattle with numbered EV charging station markers inside a 1 km search circle and a list of the nearest stations with operators and connector types from the Geoapify Places API](./screenshots/maplibre-nearest-ev-charging-stations-connector-types-screenshot.png)
+![MapLibre map of downtown Seattle with numbered EV charging station markers inside a 1 km search circle and a list of the nearest stations with operators and connector types from the Geoapify Places API](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/places-api/maplibre-nearest-ev-charging-stations-connector-types/screenshots/maplibre-nearest-ev-charging-stations-connector-types-screenshot.png)
 
 ## Quick Start
 

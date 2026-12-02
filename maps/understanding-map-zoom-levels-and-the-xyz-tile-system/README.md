@@ -30,7 +30,7 @@ A visual educational demo showing how web map tiles work across different zoom l
 
 ## Screenshot
 
-![Zoom Levels and XYZ Tiles Screenshot](./screenshots/understanding-map-zoom-levels-and-the-xyz-tile-system-screenshot.png)
+![Zoom Levels and XYZ Tiles Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/understanding-map-zoom-levels-and-the-xyz-tile-system/screenshots/understanding-map-zoom-levels-and-the-xyz-tile-system-screenshot.png)
 
 ## Quick Start
 

@@ -31,7 +31,7 @@ Click anywhere on the map to fetch place details from Geoapify and display custo
 
 ## Screenshot
 
-![Custom Markers and Popups Screenshot](./screenshots/maplibre-custom-markers-popups-with-geoapify-place-details-screenshot.png)
+![Custom Markers and Popups Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/maplibre-custom-markers-popups-with-geoapify-place-details/screenshots/maplibre-custom-markers-popups-with-geoapify-place-details-screenshot.png)
 
 ## Quick Start
 

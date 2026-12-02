@@ -33,7 +33,7 @@ Search for places by category with the built-in places list UI, automatic map ma
 
 ## Screenshot
 
-![Built-in Places List Screenshot](./screenshots/leaflet-built-in-places-list-category-search-with-default-ui-screenshot.png)
+![Built-in Places List Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoder-autocomplete/leaflet-built-in-places-list-category-search-with-default-ui/screenshots/leaflet-built-in-places-list-category-search-with-default-ui-screenshot.png)
 
 ## Quick Start
 

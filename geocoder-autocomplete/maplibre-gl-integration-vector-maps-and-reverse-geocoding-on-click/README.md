@@ -29,7 +29,7 @@ It shows how to:
 
 ## Screenshot
 
-![MapLibre Integration Screenshot](./screenshots/maplibre-gl-integration-vector-maps-and-reverse-geocoding-on-click-screenshot.png)
+![MapLibre Integration Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoder-autocomplete/maplibre-gl-integration-vector-maps-and-reverse-geocoding-on-click/screenshots/maplibre-gl-integration-vector-maps-and-reverse-geocoding-on-click-screenshot.png)
 
 ## Quick Start
 

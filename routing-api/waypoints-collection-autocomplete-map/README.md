@@ -32,7 +32,7 @@ Collect route waypoints using address autocomplete, map clicks, and drag-and-dro
 
 ## Screenshot
 
-![Waypoints Collection Screenshot](./screenshots/waypoints-collection-autocomplete-map-screenshot.png)
+![Waypoints Collection Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/routing-api/waypoints-collection-autocomplete-map/screenshots/waypoints-collection-autocomplete-map-screenshot.png)
 
 ## Quick Start
 

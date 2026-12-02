@@ -30,7 +30,7 @@ Calculate the pixel width and height of a geographic bounding box at different z
 
 ## Screenshot
 
-![BBox Calculator Screenshot](./screenshots/bbox-width-height-calculator-in-web-mercator-maplibre-geoapify-screenshot.png)
+![BBox Calculator Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/bbox-width-height-calculator-in-web-mercator-maplibre-geoapify/screenshots/bbox-width-height-calculator-in-web-mercator-maplibre-geoapify-screenshot.png)
 
 ## Quick Start
 

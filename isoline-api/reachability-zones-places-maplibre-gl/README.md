@@ -36,7 +36,7 @@ Interactive apartment search simulation combining isochrone reachability zones w
 
 ## Screenshot
 
-![Reachability Zones + Places Screenshot](./screenshots/reachability-zones-places-maplibre-gl-screenshot.png)
+![Reachability Zones + Places Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/isoline-api/reachability-zones-places-maplibre-gl/screenshots/reachability-zones-places-maplibre-gl-screenshot.png)
 
 ## Quick Start
 

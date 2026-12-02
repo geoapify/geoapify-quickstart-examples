@@ -31,7 +31,7 @@ Filter autocomplete suggestions by location type (city, street, postcode, etc.) 
 
 ## Screenshot
 
-![Autocomplete Types Screenshot](./screenshots/autocomplete-types-filter-results-by-location-type-screenshot.png)
+![Autocomplete Types Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoder-autocomplete/autocomplete-types-filter-results-by-location-type/screenshots/autocomplete-types-filter-results-by-location-type-screenshot.png)
 
 ## Quick Start
 

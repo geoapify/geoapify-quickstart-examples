@@ -12,7 +12,7 @@ This example sends 12 Colorado towns, from Denver to Leadville, to the Elevation
 
 ## Screenshot
 
-![Map of 12 Colorado towns colored red above and blue below an 8,000 ft elevation threshold, with a table sorted by elevation](./screenshots/locations-above-elevation-threshold-screenshot.png)
+![Map of 12 Colorado towns colored red above and blue below an 8,000 ft elevation threshold, with a table sorted by elevation](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/elevation-api/locations-above-elevation-threshold/screenshots/locations-above-elevation-threshold-screenshot.png)
 
 ## Quick Start
 

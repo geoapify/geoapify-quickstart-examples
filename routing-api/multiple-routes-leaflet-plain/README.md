@@ -31,7 +31,7 @@ Display multiple routes from different origins to a common destination using var
 
 ## Screenshot
 
-![Multiple Routes Plain Screenshot](./screenshots/multiple-routes-leaflet-plain-screenshot.png)
+![Multiple Routes Plain Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/routing-api/multiple-routes-leaflet-plain/screenshots/multiple-routes-leaflet-plain-screenshot.png)
 
 ## Quick Start
 

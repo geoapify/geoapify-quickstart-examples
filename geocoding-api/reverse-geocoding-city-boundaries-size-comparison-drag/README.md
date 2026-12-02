@@ -31,7 +31,7 @@ Click on the map to reverse geocode a city, load its boundary geometry, and drag
 
 ## Screenshot
 
-![Reverse Geocoding City Boundaries Size Comparison Screenshot](./screenshots/reverse-geocoding-city-boundaries-size-comparison-drag-screenshot.png)
+![Reverse Geocoding City Boundaries Size Comparison Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoding-api/reverse-geocoding-city-boundaries-size-comparison-drag/screenshots/reverse-geocoding-city-boundaries-size-comparison-drag-screenshot.png)
 
 ## Quick Start
 

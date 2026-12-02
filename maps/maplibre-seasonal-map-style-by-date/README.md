@@ -21,7 +21,7 @@ How it works:
 
 ## Screenshot
 
-![MapLibre GL map of Strasbourg in a Christmas style with rose main roads, green parks, gold paths, and Christmas tree, gift, and candy cane markers from the Geoapify Marker Icon API](./screenshots/maplibre-seasonal-map-style-by-date-screenshot.png)
+![MapLibre GL map of Strasbourg in a Christmas style with rose main roads, green parks, gold paths, and Christmas tree, gift, and candy cane markers from the Geoapify Marker Icon API](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/maplibre-seasonal-map-style-by-date/screenshots/maplibre-seasonal-map-style-by-date-screenshot.png)
 
 ## Quick Start
 

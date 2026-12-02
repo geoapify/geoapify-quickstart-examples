@@ -33,7 +33,7 @@ Interactive isochrone visualization with MapLibre GL, featuring toggle buttons f
 
 ## Screenshot
 
-![Multi-Range Isochrones Screenshot](./screenshots/geoapify-isoline-api-maplibre-gl-multi-range-isochrones-with-toggle-ranges-screenshot.png)
+![Multi-Range Isochrones Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/isoline-api/geoapify-isoline-api-maplibre-gl-multi-range-isochrones-with-toggle-ranges/screenshots/geoapify-isoline-api-maplibre-gl-multi-range-isochrones-with-toggle-ranges-screenshot.png)
 
 ## Quick Start
 

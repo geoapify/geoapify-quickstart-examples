@@ -29,7 +29,7 @@ Convert geographic coordinates (latitude/longitude) to screen pixel coordinates 
 
 ## Screenshot
 
-![Lat/Lon to Pixels Screenshot](./screenshots/maplibre-geoapify-lat-lon-to-pixels-with-map-project-screenshot.png)
+![Lat/Lon to Pixels Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/maplibre-geoapify-lat-lon-to-pixels-with-map-project/screenshots/maplibre-geoapify-lat-lon-to-pixels-with-map-project-screenshot.png)
 
 ## Quick Start
 

@@ -1,0 +1,112 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2933;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  height: 100%;
+}
+
+.left-panel {
+  padding: 28px;
+  background: #ffffff;
+  border-right: 1px solid #d9e2ec;
+  overflow-y: auto;
+}
+
+.left-panel h1 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.left-panel p {
+  margin: 0 0 18px;
+  color: #52606d;
+  line-height: 1.5;
+}
+
+.field {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+select {
+  width: 100%;
+  padding: 8px;
+  font-size: 15px;
+  border: 1px solid #bcccdc;
+  border-radius: 6px;
+}
+
+.legend {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #52606d;
+}
+
+.legend-bar {
+  height: 12px;
+  border-radius: 6px;
+}
+
+.legend-ticks {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+}
+
+.legend-no-route {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.legend-no-route .swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 12px;
+  margin: 20px 0 16px;
+}
+
+.stats dt {
+  color: #52606d;
+}
+
+.stats dd {
+  margin: 0;
+  font-weight: bold;
+  text-align: right;
+}
+
+.left-panel .status {
+  font-size: 14px;
+}
+
+.right-panel {
+  min-width: 0;
+}
+
+#map {
+  height: 100%;
+}
+
+#map .maplibregl-canvas {
+  cursor: crosshair;
+}

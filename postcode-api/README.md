@@ -19,7 +19,7 @@ Each CodePen demo is linked from the `Live Demo` column in the code examples tab
 
 | Screenshot | Example | Description | Source Code | Live Demo |
 |------------|---------|-------------|-------------|-----------|
-| <img src="./draw-zip-codes-in-a-circle-on-a-map/screenshots/draw-zip-codes-in-a-circle-on-a-map-screenshot.png" alt="Map of central Boston with a 3 km circle filled with 25 colored ZIP code areas" width="220"> | Draw Every ZIP Code in a Circle on a Map | Click the map to draw a circle and color every ZIP code area that reaches into it, cut to the circle. | [Open example](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/postcode-api/draw-zip-codes-in-a-circle-on-a-map/) | [CodePen](https://codepen.io/editor/geoapify/pen/01a21844-f310-7285-b496-ce236fe852b0) |
+| <img src="https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/postcode-api/draw-zip-codes-in-a-circle-on-a-map/screenshots/draw-zip-codes-in-a-circle-on-a-map-screenshot.png" alt="Map of central Boston with a 3 km circle filled with 25 colored ZIP code areas" width="220"> | Draw Every ZIP Code in a Circle on a Map | Click the map to draw a circle and color every ZIP code area that reaches into it, cut to the circle. | [Open example](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/postcode-api/draw-zip-codes-in-a-circle-on-a-map/) | [CodePen](https://codepen.io/editor/geoapify/pen/01a21844-f310-7285-b496-ce236fe852b0) |
 
 ## Geoapify API Key
 

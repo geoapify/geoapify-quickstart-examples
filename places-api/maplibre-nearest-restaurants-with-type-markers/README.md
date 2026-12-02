@@ -22,7 +22,7 @@ How it works:
 
 ## Screenshot
 
-![MapLibre map showing nearby restaurant markers generated with Geoapify APIs](./screenshots/maplibre-nearest-restaurants-with-type-markers-screenshot.png)
+![MapLibre map showing nearby restaurant markers generated with Geoapify APIs](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/places-api/maplibre-nearest-restaurants-with-type-markers/screenshots/maplibre-nearest-restaurants-with-type-markers-screenshot.png)
 
 ## Quick Start
 

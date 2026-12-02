@@ -20,7 +20,7 @@ The comparison uses the package's bundled IANA Time Zone Database rather than th
 
 ## Screenshot
 
-![Timezone compare tool showing New York and London local times, UTC offsets, DST states, and next transitions](./screenshots/timezone-compare-iana-timezone-offsets-and-dst-screenshot.png)
+![Timezone compare tool showing New York and London local times, UTC offsets, DST states, and next transitions](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/timezones/timezone-compare-iana-timezone-offsets-and-dst/screenshots/timezone-compare-iana-timezone-offsets-and-dst-screenshot.png)
 
 ## Quick Start
 

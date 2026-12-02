@@ -31,7 +31,7 @@ Click any country to load its geometry, then drag it across the map to visually 
 
 ## Screenshot
 
-![Country Geometry Projection Drag Screenshot](./screenshots/maplibre-country-geometry-projection-drag-screenshot.png)
+![Country Geometry Projection Drag Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/maplibre-country-geometry-projection-drag/screenshots/maplibre-country-geometry-projection-drag-screenshot.png)
 
 ## Quick Start
 

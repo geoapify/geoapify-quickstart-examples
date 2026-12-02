@@ -24,7 +24,7 @@ How it works:
 
 ## Screenshot
 
-![MapLibre map of downtown Seattle with a dashed 1 km search circle around Pike Place Market, nine numbered green Starbucks markers, and a list of the nearest Starbucks places with street addresses and distances from 37 m to 726 m](./screenshots/maplibre-find-nearest-brand-stores-places-name-search-screenshot.png)
+![MapLibre map of downtown Seattle with a dashed 1 km search circle around Pike Place Market, nine numbered green Starbucks markers, and a list of the nearest Starbucks places with street addresses and distances from 37 m to 726 m](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/places-api/maplibre-find-nearest-brand-stores-places-name-search/screenshots/maplibre-find-nearest-brand-stores-places-name-search-screenshot.png)
 
 ## Quick Start
 

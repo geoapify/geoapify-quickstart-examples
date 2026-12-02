@@ -31,7 +31,7 @@ Display isochrone (travel time) and isodistance polygons on a Leaflet map with c
 
 ## Screenshot
 
-![Isoline Polygons Screenshot](./screenshots/visualizing-geojson-polygons-with-leaflet-and-geoapify-isoline-api-screenshot.png)
+![Isoline Polygons Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/isoline-api/visualizing-geojson-polygons-with-leaflet-and-geoapify-isoline-api/screenshots/visualizing-geojson-polygons-with-leaflet-and-geoapify-isoline-api-screenshot.png)
 
 ## Quick Start
 

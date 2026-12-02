@@ -31,7 +31,7 @@ Integrate Geocoder Autocomplete with Leaflet to display search results as marker
 
 ## Screenshot
 
-![Leaflet Integration Screenshot](./screenshots/leaflet-integration-address-search-and-markers-on-interactive-map-screenshot.png)
+![Leaflet Integration Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoder-autocomplete/leaflet-integration-address-search-and-markers-on-interactive-map/screenshots/leaflet-integration-address-search-and-markers-on-interactive-map-screenshot.png)
 
 ## Quick Start
 

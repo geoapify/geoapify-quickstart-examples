@@ -32,7 +32,7 @@ Interactive demonstration of all Geocoder Autocomplete events with real-time log
 
 ## Screenshot
 
-![Events Showcase Screenshot](./screenshots/events-showcase-demonstrates-available-events-and-callbacks-screenshot.png)
+![Events Showcase Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geocoder-autocomplete/events-showcase-demonstrates-available-events-and-callbacks/screenshots/events-showcase-demonstrates-available-events-and-callbacks-screenshot.png)
 
 ## Quick Start
 

@@ -31,7 +31,7 @@ Build your first interactive web map using OpenLayers and Geoapify raster tiles,
 
 ## Screenshot
 
-![OpenLayers First Map Screenshot](./screenshots/openlayers-first-interactive-map-with-geoapify-tiles-screenshot.png)
+![OpenLayers First Map Screenshot](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/openlayers-first-interactive-map-with-geoapify-tiles/screenshots/openlayers-first-interactive-map-with-geoapify-tiles-screenshot.png)
 
 ## Quick Start
 
