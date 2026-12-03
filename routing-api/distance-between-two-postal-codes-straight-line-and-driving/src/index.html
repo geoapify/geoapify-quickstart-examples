@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Distance Between Two Postal Codes: Straight-Line and Driving - Geoapify</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css" />
+  <link rel="stylesheet" href="./style.css" inline />
+</head>
+
+<body>
+  <main class="app">
+    <aside class="left-panel">
+      <h1>Distance between two postal codes</h1>
+      <p>
+        The Geocoding API turns each postal code into a point (<code>postcode</code> with <code>type=postcode</code>).
+        The straight-line distance is calculated from the two points, the driving distance and time come from the
+        Routing API.
+      </p>
+
+      <form id="distance-form">
+        <label class="field" for="country-select">Country</label>
+        <select id="country-select">
+          <option value="us" selected>United States (ZIP)</option>
+          <option value="in">India (PIN)</option>
+          <option value="gb">United Kingdom</option>
+          <option value="de">Germany</option>
+        </select>
+
+        <div class="inputs">
+          <div>
+            <label class="field" for="from-input"><span class="dot dot-a">A</span> From</label>
+            <input id="from-input" type="text" autocomplete="off" required />
+          </div>
+          <div>
+            <label class="field" for="to-input"><span class="dot dot-b">B</span> To</label>
+            <input id="to-input" type="text" autocomplete="off" required />
+          </div>
+        </div>
+
+        <button type="submit">Calculate distance</button>
+      </form>
+
+      <dl id="stats" class="stats"></dl>
+      <p id="status" class="status">Loading…</p>
+    </aside>
+
+    <section class="right-panel">
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+  <script src="./script.js" inline></script>
+</body>
+
+</html>

@@ -63,7 +63,7 @@ Map setup, tiles, visualization fundamentals, and utility demos.
 | [Custom Markers & Popups](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/maplibre-custom-markers-popups-with-geoapify-place-details) | Rich place details in popups | MapLibre GL | Places API |
 | [BBox Calculator](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/bbox-width-height-calculator-in-web-mercator-maplibre-geoapify) | Calculate bounding box dimensions | MapLibre GL | Map Tiles |
 
-### 🚗 Routing API (10 examples)
+### 🚗 Routing API (11 examples)
 
 Route calculation, visualization, and interactive routing features.
 
@@ -79,6 +79,7 @@ Route calculation, visualization, and interactive routing features.
 | [Route Drag & Edit - Leaflet](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/routing-api/route-drag-edit-leaflet) | Interactive route editing | Leaflet | Routing API |
 | [Route Drag & Edit - MapLibre](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/routing-api/route-drag-edit-maplibre) | Drag waypoints to recalculate route | MapLibre GL | Routing API |
 | [Visualize GeoJSON Routes](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/routing-api/visualizing-geojson-routes-with-leaflet-and-geoapify-routing-api) | Routes on map | Leaflet | Routing API |
+| [Distance Between Two Postal Codes](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/routing-api/distance-between-two-postal-codes-straight-line-and-driving) | Straight-line and driving distance between two ZIP, PIN or postcodes | MapLibre GL | Routing API, Geocoding API |
 
 ### ⏱️ Isoline API (4 examples)
 
