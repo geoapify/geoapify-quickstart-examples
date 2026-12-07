@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simplify a City Boundary with a Tolerance Slider - Geoapify</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css" />
+  <link rel="stylesheet" href="./style.css" inline />
+</head>
+
+<body>
+  <main class="app">
+    <aside class="left-panel">
+      <h1>Simplify a city boundary</h1>
+      <p>
+        The Geometry Operations API <code>simplify</code> operation removes vertices from a polygon and keeps its
+        shape. Move the tolerance and compare the simplified boundary with the original.
+      </p>
+
+      <label class="field" for="city-select">City</label>
+      <select id="city-select">
+        <option value="13.405,52.52" selected>Berlin, Germany</option>
+        <option value="12.3358,45.4371">Venice, Italy</option>
+        <option value="10.7522,59.9139">Oslo, Norway</option>
+        <option value="4.9041,52.3676">Amsterdam, Netherlands</option>
+        <option value="-122.3321,47.6062">Seattle, USA</option>
+      </select>
+      <p class="hint">Or click the map to load the city there.</p>
+
+      <label class="field" for="tolerance-range">Tolerance <span class="unit">(degrees)</span></label>
+      <div class="tolerance-row">
+        <input id="tolerance-range" type="range" min="0" max="100" step="1" />
+        <input id="tolerance-input" type="number" min="0" step="0.0001" />
+      </div>
+      <p id="tolerance-meters" class="hint"></p>
+
+      <label class="checkbox">
+        <input id="high-quality" type="checkbox" checked />
+        <span><code>highQuality</code>: keep the shape closer, a bit slower</span>
+      </label>
+      <label class="checkbox">
+        <input id="show-original" type="checkbox" checked />
+        <span>Show the original boundary</span>
+      </label>
+      <label class="checkbox">
+        <input id="show-vertices" type="checkbox" checked />
+        <span>Show the simplified vertices</span>
+      </label>
+
+      <ul class="legend">
+        <li><span class="swatch original-swatch"></span>Original boundary</li>
+        <li><span class="swatch simplified-swatch"></span>Simplified boundary</li>
+      </ul>
+
+      <dl id="stats" class="stats"></dl>
+
+      <label class="field">Request body</label>
+      <pre id="request-body" class="request-body"></pre>
+
+      <p id="status" class="status">Loading the city boundary…</p>
+    </aside>
+
+    <section class="right-panel">
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+  <script src="./script.js" inline></script>
+</body>
+
+</html>
