@@ -35,7 +35,7 @@ Note: In rare cases, browser policies or extensions can restrict `file://` acces
 
 ## 📦 Examples by Category
 
-### 🗺️ Maps (18 examples)
+### 🗺️ Maps (26 examples)
 
 Map setup, tiles, visualization fundamentals, and utility demos.
 
@@ -59,6 +59,11 @@ Map setup, tiles, visualization fundamentals, and utility demos.
 | [Leaflet First Map](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/leaflet-first-interactive-map-with-geoapify-tiles) | Basic Leaflet map setup | Leaflet | Map Tiles |
 | [OpenLayers First Map](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/openlayers-first-interactive-map-with-geoapify-tiles) | Basic OpenLayers map setup | OpenLayers | Map Tiles |
 | [OpenLayers Projection Switcher](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/openlayers-geoapify-map-projection-switcher) | Reproject Geoapify Web Mercator raster tiles into global and country-specific CRSs | OpenLayers, Proj4js | Map Tiles |
+| [OpenLayers Raster Base Map](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/openlayers-raster-base-map-geoapify-tiles) | Show sharp @2x raster tiles in OpenLayers | OpenLayers | Map Tiles |
+| [OpenLayers Vector Map Style Switcher](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/openlayers-vector-map-style-switcher) | Switch between Geoapify vector styles in OpenLayers | OpenLayers, ol-mapbox-style | Map Tiles |
+| [OpenLayers Markers with Popups](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/openlayers-markers-with-popups-marker-icon-api) | Marker Icon API pins placed with the Icon-* headers, with popups | OpenLayers | Map Tiles, Map Marker API |
+| [OpenLayers GeoJSON Isochrones](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/openlayers-geojson-isochrones-isoline-api) | Show and style GeoJSON walking-time areas from the Isoline API | OpenLayers | Map Tiles, Isoline API |
+| [OpenLayers Map Label Language Switcher](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/openlayers-map-label-language-switcher) | Show vector map labels in the user's language and switch them | OpenLayers, ol-mapbox-style | Map Tiles |
 | [D3 Geo Projection Explorer](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/d3-geo-projection-switcher) | Compare cylindrical, pseudocylindrical, and polyhedral world projections with a Mercator raster basemap | D3 Geo | Map Tiles |
 | [Custom Markers & Popups](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/maplibre-custom-markers-popups-with-geoapify-place-details) | Rich place details in popups | MapLibre GL | Places API |
 | [BBox Calculator](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/bbox-width-height-calculator-in-web-mercator-maplibre-geoapify) | Calculate bounding box dimensions | MapLibre GL | Map Tiles |

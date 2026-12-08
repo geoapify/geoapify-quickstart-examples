@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OpenLayers GeoJSON Layer with Geoapify Isochrones</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@10.11.0/ol.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- no-bundle keeps one shared copy of every OpenLayers module. -->
+    <script type="importmap">
+      {
+        "imports": {
+          "ol": "https://esm.sh/ol@10.11.0&no-bundle",
+          "ol/": "https://esm.sh/ol@10.11.0&no-bundle/"
+        }
+      }
+    </script>
+  </head>
+
+  <body>
+    <div id="map"></div>
+    <div class="panel">
+      <strong>Walk from Marienplatz, Munich</strong>
+      <div><span class="swatch" style="background: #1a9850"></span>5 minutes</div>
+      <div><span class="swatch" style="background: #f9a825"></span>10 minutes</div>
+      <div><span class="swatch" style="background: #d73027"></span>15 minutes</div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+
+</html>

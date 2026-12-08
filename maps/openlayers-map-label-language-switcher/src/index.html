@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OpenLayers Map Label Language Switcher</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@10.11.0/ol.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- no-bundle keeps one shared copy of every OpenLayers module. -->
+    <script type="importmap">
+      {
+        "imports": {
+          "ol": "https://esm.sh/ol@10.11.0&no-bundle",
+          "ol/": "https://esm.sh/ol@10.11.0&no-bundle/",
+          "ol-mapbox-style": "https://esm.sh/ol-mapbox-style@13.11.0?external=ol"
+        }
+      }
+    </script>
+  </head>
+
+  <body>
+    <div id="map"></div>
+    <label class="panel">
+      Map language
+      <select id="language-select" disabled>
+        <option value="en">English</option>
+        <option value="de">Deutsch</option>
+        <option value="fr">Français</option>
+        <option value="it">Italiano</option>
+        <option value="ja">日本語</option>
+      </select>
+    </label>
+
+    <script type="module" src="script.js"></script>
+  </body>
+
+</html>

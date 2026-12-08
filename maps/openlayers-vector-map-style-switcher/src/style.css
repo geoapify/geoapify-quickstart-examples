@@ -1,0 +1,28 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+}
+
+.panel {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 1px 6px rgb(0 0 0 / 25%);
+  font-size: 15px;
+}
+
+.panel select {
+  margin-left: 6px;
+  padding: 4px;
+  font: inherit;
+}
