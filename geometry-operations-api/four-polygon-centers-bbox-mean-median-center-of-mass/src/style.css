@@ -1,0 +1,154 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2933;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  height: 100%;
+}
+
+.left-panel {
+  padding: 24px 28px;
+  background: #ffffff;
+  border-right: 1px solid #d9e2ec;
+  overflow-y: auto;
+}
+
+.left-panel h1 {
+  margin: 0 0 12px;
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+.left-panel p {
+  margin: 0 0 18px;
+  color: #52606d;
+  line-height: 1.5;
+}
+
+.left-panel code {
+  font-size: 13px;
+}
+
+.field {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.left-panel .hint {
+  margin: 6px 0 18px;
+  font-size: 13px;
+}
+
+select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px;
+  font-size: 15px;
+  border: 1px solid #bcccdc;
+  border-radius: 6px;
+}
+
+.centers {
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.checkbox {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.checkbox input {
+  margin: 3px 0 0;
+  accent-color: #0b7285;
+}
+
+.badge {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 20px;
+  text-align: center;
+}
+
+.center-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.center-result {
+  font-size: 13px;
+  color: #52606d;
+}
+
+.center-result .inside {
+  color: #2b8a3e;
+  font-weight: bold;
+}
+
+.center-result .outside {
+  color: #c92a2a;
+  font-weight: bold;
+}
+
+.left-panel .summary {
+  margin-top: 16px;
+  padding: 10px 12px;
+  background: #f0f4f8;
+  border-radius: 6px;
+  color: #1f2933;
+  font-size: 14px;
+}
+
+.left-panel .status {
+  font-size: 14px;
+}
+
+.right-panel {
+  min-width: 0;
+}
+
+#map {
+  height: 100%;
+}
+
+#map .maplibregl-canvas {
+  cursor: crosshair;
+}
+
+.center-marker {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+  color: #ffffff;
+  font: bold 13px/24px Arial, Helvetica, sans-serif;
+  text-align: center;
+  cursor: default;
+}
+
+/* A center outside the city gets a dashed ring. */
+.center-marker.outside {
+  border: 2px dashed #1f2933;
+}

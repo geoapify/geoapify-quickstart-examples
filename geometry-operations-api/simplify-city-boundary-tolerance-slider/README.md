@@ -154,6 +154,7 @@ How it works:
 
 ## Useful Links
 
+- Tutorial on dev.to: [1,025 Vertices to 122: Simplify a City Boundary in JavaScript](https://dev.to/geoapify-maps-api/1025-vertices-to-122-simplify-a-city-boundary-in-javascript-7ko)
 - How-to guide: [Simplify a large GeoJSON polygon or line](https://apidocs.geoapify.com/how-to/data-processing/simplify-geojson/)
 - Geoapify API documentation: [https://apidocs.geoapify.com/](https://apidocs.geoapify.com/)
 - Geoapify CodePen examples: [https://codepen.io/geoapify](https://codepen.io/geoapify)

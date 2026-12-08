@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Four Centers of a Polygon: BBox, Mean, Median and Center of Mass - Geoapify</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css" />
+  <link rel="stylesheet" href="./style.css" inline />
+</head>
+
+<body>
+  <main class="app">
+    <aside class="left-panel">
+      <h1>Four centers of one polygon</h1>
+      <p>
+        "The center of a city" can mean four different points. The Geometry Operations API calculates each of
+        them, and <code>pointsWithinPolygon</code> checks which ones are inside the city.
+      </p>
+
+      <label class="field" for="city-select">City</label>
+      <select id="city-select">
+        <option value="-118.2437,34.0522" selected>Los Angeles, USA</option>
+        <option value="9.9937,53.5511">Hamburg, Germany</option>
+        <option value="12.3358,45.4371">Venice, Italy</option>
+        <option value="13.405,52.52">Berlin, Germany</option>
+        <option value="-95.3698,29.7604">Houston, USA</option>
+      </select>
+      <p class="hint">Or click the map to load the city there.</p>
+
+      <div class="field">Center methods</div>
+      <ul id="centers" class="centers"></ul>
+
+      <label class="checkbox">
+        <input id="show-bbox" type="checkbox" checked />
+        <span>Show the bounding box</span>
+      </label>
+      <label class="checkbox">
+        <input id="show-vertices" type="checkbox" />
+        <span>Show the boundary vertices</span>
+      </label>
+
+      <p id="summary" class="summary"></p>
+      <p id="status" class="status">Loading the city boundary…</p>
+    </aside>
+
+    <section class="right-panel">
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+  <script src="./script.js" inline></script>
+</body>
+
+</html>

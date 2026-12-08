@@ -153,13 +153,14 @@ List postcodes and ZIP codes in an area and draw their shapes.
 |---------|-------------|---------|------|
 | [Draw Every ZIP Code in a Circle](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/postcode-api/draw-zip-codes-in-a-circle-on-a-map) | Click the map to draw a circle and color every ZIP code area that reaches into it | MapLibre GL | Postcode API, Map Tiles |
 
-### 📐 Geometry Operations API (1 example)
+### 📐 Geometry Operations API (2 examples)
 
 Simplify, transform and measure GeoJSON geometries.
 
 | Example | Description | Library | APIs |
 |---------|-------------|---------|------|
 | [Simplify a City Boundary](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/geometry-operations-api/simplify-city-boundary-tolerance-slider) | Simplify a city boundary with a tolerance slider and `highQuality`, vertex count and GeoJSON size before and after | MapLibre GL | Geometry Operations API, Geocoding API, Place Details API, Map Tiles |
+| [Four Centers of a Polygon](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/geometry-operations-api/four-polygon-centers-bbox-mean-median-center-of-mass) | Bounding box center, mean, median and center of mass of a city boundary, with a `pointsWithinPolygon` check for centers outside the city | MapLibre GL | Geometry Operations API, Geocoding API, Place Details API, Map Tiles |
 
 ### 🔢 Matrix API (3 examples)
 
