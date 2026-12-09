@@ -18,6 +18,10 @@ The example opens on Manhattan. Pick another city (Los Angeles, Paris or Berlin)
 
 Loading a city costs five Geometry Operations API requests: center of mass, area, and the first rotate, scale and area. Each slider change costs three or four: rotate, scale, move (skipped at 0 km) and area.
 
+## Live Demo
+
+[![Open in CodePen](https://img.shields.io/badge/Open%20in-CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/editor/geoapify/pen/01a25a8c-8ffd-75b7-b5d0-77e2b14034a8)
+
 ## Screenshot
 
 ![Manhattan city boundary rotated 60 degrees clockwise, scaled 1.5 times around its center of mass and moved 20 km east with the Geoapify Geometry Operations API on a MapLibre map; area 86.7 km² before and 195.1 km² after](https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/geometry-operations-api/rotate-scale-move-city-outline-sliders/screenshots/rotate-scale-move-city-outline-sliders-screenshot.png)
@@ -134,6 +138,7 @@ How it works:
 
 ## Useful Links
 
+- Tutorial on dev.to: [What If Manhattan Ran East–West? Rotate, Scale and Move GeoJSON in JS](https://dev.to/geoapify-maps-api/what-if-manhattan-ran-east-west-rotate-scale-and-move-geojson-in-js-36l4)
 - Geoapify API documentation: [https://apidocs.geoapify.com/](https://apidocs.geoapify.com/)
 - Geometry Operations API docs: [https://apidocs.geoapify.com/docs/geometry-operations/](https://apidocs.geoapify.com/docs/geometry-operations/)
 - Geoapify CodePen examples: [https://codepen.io/geoapify](https://codepen.io/geoapify)
