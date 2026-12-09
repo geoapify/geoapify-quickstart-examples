@@ -1,0 +1,187 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2933;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  height: 100%;
+}
+
+.left-panel {
+  padding: 20px 28px;
+  background: #ffffff;
+  border-right: 1px solid #d9e2ec;
+  overflow-y: auto;
+}
+
+.left-panel h1 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.left-panel p {
+  margin: 0 0 14px;
+  color: #52606d;
+  line-height: 1.45;
+}
+
+.field {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.unit {
+  font-weight: normal;
+  color: #52606d;
+}
+
+.left-panel .hint {
+  margin: 6px 0 14px;
+  font-size: 13px;
+}
+
+select,
+input[type="number"] {
+  box-sizing: border-box;
+  padding: 8px;
+  font-size: 15px;
+  border: 1px solid #bcccdc;
+  border-radius: 6px;
+}
+
+select {
+  width: 100%;
+}
+
+.slider-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.slider-row input[type="range"] {
+  flex: 1;
+  accent-color: #7048e8;
+}
+
+.slider-row input[type="number"] {
+  width: 84px;
+}
+
+button {
+  padding: 7px 16px;
+  font-size: 14px;
+  color: #1f2933;
+  background: #f0f4f8;
+  border: 1px solid #bcccdc;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #d9e2ec;
+}
+
+.readout {
+  margin: 14px 0 0;
+  padding: 10px 12px;
+  background: #f0f4f8;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.readout {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 12px;
+}
+
+.readout dt {
+  color: #52606d;
+}
+
+.readout dd {
+  margin: 0;
+  font-weight: bold;
+}
+
+.legend {
+  margin: 12px 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  color: #52606d;
+}
+
+.legend li {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.swatch {
+  flex: none;
+  width: 22px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+.swatch.original {
+  border: 2px dashed #52606d;
+  box-sizing: border-box;
+}
+
+.swatch.transformed {
+  background: rgba(112, 72, 232, 0.2);
+  border: 2px solid #7048e8;
+  box-sizing: border-box;
+}
+
+.swatch.pivot {
+  width: 12px;
+  margin: 0 5px;
+  border-radius: 50%;
+  background: #e03131;
+}
+
+.left-panel .status {
+  font-size: 14px;
+}
+
+.right-panel {
+  position: relative;
+  min-width: 0;
+}
+
+/* The legend sits on the map, in the bottom-left corner. */
+.map-legend {
+  position: absolute;
+  left: 10px;
+  bottom: 30px;
+  margin: 0;
+  padding: 8px 10px 2px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  font-size: 13px;
+}
+
+#map {
+  height: 100%;
+}
+
+#map .maplibregl-canvas {
+  cursor: crosshair;
+}

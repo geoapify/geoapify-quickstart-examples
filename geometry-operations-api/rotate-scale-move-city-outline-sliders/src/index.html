@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rotate, Scale and Move a City Outline with Sliders - Geoapify</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css" />
+  <link rel="stylesheet" href="./style.css" inline />
+</head>
+
+<body>
+  <main class="app">
+    <aside class="left-panel">
+      <h1>Rotate, scale and move a city outline</h1>
+      <p>
+        The Geometry Operations API rotates and scales a real city boundary around its center of mass, moves it,
+        and measures the area before and after.
+      </p>
+
+      <label class="field" for="city-select">City</label>
+      <select id="city-select">
+        <option value="-73.97,40.78" selected>Manhattan, New York, USA</option>
+        <option value="-118.2437,34.0522">Los Angeles, USA</option>
+        <option value="2.3522,48.8566">Paris, France</option>
+        <option value="13.405,52.52">Berlin, Germany</option>
+      </select>
+      <p class="hint">Or click the map to load the city there.</p>
+
+      <label class="field" for="angle-range">Rotation <span class="unit">(degrees, clockwise)</span></label>
+      <div class="slider-row">
+        <input id="angle-range" type="range" min="-180" max="180" step="1" value="0" />
+        <input id="angle-input" type="number" min="-180" max="180" step="1" value="0" />
+      </div>
+
+      <label class="field" for="scale-range">Scale <span class="unit">(factor)</span></label>
+      <div class="slider-row">
+        <input id="scale-range" type="range" min="0.25" max="3" step="0.05" value="1" />
+        <input id="scale-input" type="number" min="0.25" max="3" step="0.05" value="1" />
+      </div>
+
+      <label class="field" for="distance-range">Move <span class="unit">(kilometers)</span></label>
+      <div class="slider-row">
+        <input id="distance-range" type="range" min="0" max="50" step="0.5" value="0" />
+        <input id="distance-input" type="number" min="0" max="50" step="0.5" value="0" />
+      </div>
+
+      <label class="field" for="direction-range">Direction <span class="unit">(degrees, 0 = north, 90 = east)</span></label>
+      <div class="slider-row">
+        <input id="direction-range" type="range" min="0" max="359" step="1" value="0" />
+        <input id="direction-input" type="number" min="0" max="359" step="1" value="0" />
+      </div>
+      <p class="hint">Moving north or south changes the area a little: the outline keeps its size in degrees.</p>
+
+      <button id="reset" type="button">Reset</button>
+
+      <dl class="readout">
+        <dt>Pivot</dt>
+        <dd id="pivot">…</dd>
+        <dt>City area</dt>
+        <dd id="area-original">…</dd>
+        <dt>New area</dt>
+        <dd id="area-transformed">…</dd>
+      </dl>
+
+      <p id="status" class="status">Loading the city boundary…</p>
+    </aside>
+
+    <section class="right-panel">
+      <div id="map"></div>
+      <ul class="legend map-legend">
+        <li><span class="swatch original"></span>Original boundary</li>
+        <li><span class="swatch transformed"></span>Rotated, scaled and moved outline</li>
+        <li><span class="swatch pivot"></span>Pivot: the city's center of mass</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+  <script src="./script.js" inline></script>
+</body>
+
+</html>

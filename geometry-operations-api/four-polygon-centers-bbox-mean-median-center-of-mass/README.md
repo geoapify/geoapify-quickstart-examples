@@ -160,6 +160,7 @@ How it works:
 ## Useful Links
 
 - How-to guide: [How to find the center of a GeoJSON polygon](https://apidocs.geoapify.com/how-to/data-processing/find-polygon-center/)
+- Tutorial on dev.to: [The Center of Los Angeles Is in Beverly Hills: 4 Polygon Centers in JS](https://dev.to/geoapify-maps-api/the-center-of-los-angeles-is-in-beverly-hills-4-polygon-centers-in-js-2l5d)
 - Geoapify API documentation: [https://apidocs.geoapify.com/](https://apidocs.geoapify.com/)
 - Geometry Operations API docs: [https://apidocs.geoapify.com/docs/geometry-operations/](https://apidocs.geoapify.com/docs/geometry-operations/)
 - Geoapify CodePen examples: [https://codepen.io/geoapify](https://codepen.io/geoapify)
