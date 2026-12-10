@@ -120,6 +120,7 @@ How it works:
 - [Geoapify API documentation](https://apidocs.geoapify.com/)
 - [How to Show OpenLayers Labels in Your Users' Language](https://apidocs.geoapify.com/how-to/maps/localize-map-openlayers/)
 - [Geoapify My Projects: get an API key](https://myprojects.geoapify.com/)
+- Tutorial on dev.to: [One Map Tile, Five Names for Geneva: Translate OpenLayers Labels in JS](https://dev.to/geoapify-maps-api/one-map-tile-five-names-for-geneva-translate-openlayers-labels-in-js-3hfm)
 - CodePen demo: [https://codepen.io/editor/geoapify/pen/01a255cc-7ac5-75d9-af4f-770166e7ce66](https://codepen.io/editor/geoapify/pen/01a255cc-7ac5-75d9-af4f-770166e7ce66)
 
 ## License
