@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walking Tour Planner on a Leaflet Map: Add Stops, Optimize the Order, Minutes per Leg</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="tour-panel">
+      <h3>Walking tour planner</h3>
+      <p class="hint">Click the map to add a stop</p>
+
+      <div id="tour-summary" class="tour-summary"></div>
+
+      <ol id="tour-list" class="tour-list"></ol>
+
+      <label class="optimize-option">
+        <input type="checkbox" id="optimize-stops">
+        Optimize stop order
+        <span class="option-hint">The first and last stops stay in place</span>
+      </label>
+
+      <button id="build-btn" class="btn-build">Build a route</button>
+      <button id="show-all-btn" class="btn-secondary" hidden>Show the whole tour</button>
+
+      <p class="note">Walking time between stops only. Time spent at each stop is not included.</p>
+    </div>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

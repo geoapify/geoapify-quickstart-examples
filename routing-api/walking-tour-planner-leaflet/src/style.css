@@ -1,0 +1,188 @@
+/* Base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Map */
+#map {
+  position: absolute;
+  top: 0;
+  left: 320px;
+  right: 0;
+  bottom: 0;
+}
+
+/* Side panel */
+.tour-panel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 320px;
+  height: 100%;
+  background: #fff;
+  padding: 20px;
+  overflow-y: auto;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.tour-panel h3 {
+  margin-bottom: 4px;
+  font-size: 20px;
+  color: #333;
+}
+
+.hint {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 16px;
+}
+
+.tour-summary {
+  font-size: 14px;
+  color: #333;
+  background: #f1f8f1;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+}
+
+/* Stops and legs */
+.tour-list {
+  list-style: none;
+}
+
+.tour-stop {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  padding: 4px 0;
+}
+
+.stop-number {
+  flex: 0 0 26px;
+  height: 26px;
+  border: 2px solid #2e7d32;
+  border-radius: 50%;
+  color: #2e7d32;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tour-leg {
+  display: flex;
+  gap: 10px;
+  margin-left: 12px;
+  padding: 6px 0 6px 22px;
+  border-left: 3px dotted #2e7d32;
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+}
+
+.tour-leg:hover {
+  color: #000;
+}
+
+.tour-leg.selected {
+  border-left: 3px solid #ff6f00;
+  color: #000;
+}
+
+.leg-time {
+  font-weight: 600;
+}
+
+.leg-distance {
+  color: #888;
+}
+
+.stop-name {
+  flex: 1;
+}
+
+.btn-remove {
+  flex: 0 0 24px;
+  height: 24px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: #999;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.btn-remove:hover {
+  background: #fdecea;
+  color: #c62828;
+}
+
+/* Options and buttons */
+.optimize-option {
+  display: block;
+  margin-top: 16px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+}
+
+.option-hint {
+  display: block;
+  margin-left: 22px;
+  font-size: 12px;
+  color: #888;
+}
+
+.btn-build,
+.btn-secondary {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-build {
+  border: none;
+  background: #2e7d32;
+  color: #fff;
+}
+
+.btn-build:hover {
+  background: #1b5e20;
+}
+
+.btn-build:disabled {
+  background: #a5c8a7;
+  cursor: default;
+}
+
+.btn-secondary {
+  border: 1px solid #2e7d32;
+  background: #fff;
+  color: #2e7d32;
+}
+
+.btn-secondary:hover {
+  background: #f1f8f1;
+}
+
+.note {
+  font-size: 12px;
+  color: #888;
+  margin-top: 16px;
+}
