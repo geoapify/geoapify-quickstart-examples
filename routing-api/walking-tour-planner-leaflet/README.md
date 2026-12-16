@@ -144,6 +144,7 @@ How it works:
 
 ## Useful Links
 
+- Tutorial on dev.to: [Same Six Sights, Half the Walk: A Walking Tour Planner in JavaScript](https://dev.to/geoapify-maps-api/same-six-sights-half-the-walk-a-walking-tour-planner-in-javascript-3edc)
 - Geoapify API documentation: [https://apidocs.geoapify.com/](https://apidocs.geoapify.com/)
 - Geoapify pricing and credits: [https://www.geoapify.com/pricing/](https://www.geoapify.com/pricing/)
 - Geoapify CodePen examples: [https://codepen.io/geoapify](https://codepen.io/geoapify)

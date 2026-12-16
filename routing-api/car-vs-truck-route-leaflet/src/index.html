@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car vs Truck Route on a Leaflet Map: Pick a Truck Mode, See Its Weight and Height Limits</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@geoapify/geocoder-autocomplete@3.1.0/styles/minimal.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="route-panel">
+      <h3>Car vs truck route</h3>
+      <p class="hint">Search an address, click the map to set A and B, or drag the markers</p>
+
+      <div class="points">
+        <div class="point-row">
+          <span class="point-label">A</span>
+          <div id="autocomplete-A" class="autocomplete-container"></div>
+        </div>
+        <div class="point-row">
+          <span class="point-label">B</span>
+          <div id="autocomplete-B" class="autocomplete-container"></div>
+        </div>
+      </div>
+
+      <label class="field-label" for="truck-mode">Truck mode</label>
+      <select id="truck-mode">
+        <option value="light_truck">Light truck</option>
+        <option value="medium_truck">Medium truck</option>
+        <option value="truck" selected>Truck</option>
+        <option value="heavy_truck">Heavy truck</option>
+        <option value="truck_dangerous_goods">Truck with dangerous goods</option>
+        <option value="long_truck">Long truck</option>
+      </select>
+
+      <div id="mode-limits" class="mode-limits"></div>
+
+      <div class="results">
+        <div class="result-row">
+          <span class="swatch swatch-car"></span>
+          <span class="result-name">Car</span>
+          <span id="car-result" class="result-value">—</span>
+        </div>
+        <div class="result-row">
+          <span class="swatch swatch-truck"></span>
+          <span class="result-name">Truck</span>
+          <span id="truck-result" class="result-value">—</span>
+        </div>
+        <p id="difference" class="difference"></p>
+      </div>
+
+      <p class="note">
+        The Routing API has no height or weight parameters: each mode has fixed, documented limits.
+        Restrictions come from map data, so drivers must always follow posted signs.
+      </p>
+    </div>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@geoapify/geocoder-autocomplete@3.1.0/dist/index.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
