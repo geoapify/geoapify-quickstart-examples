@@ -51,6 +51,13 @@ const ROUTE_MATRIX_API_URL = "https://api.geoapify.com/v1/routematrix";
 // https://myprojects.geoapify.com/
 const API_KEY_EXECUTION = "5402608de7c44a2d95121c407ad2110b";
 
+// Route Matrix limits and credits: https://apidocs.geoapify.com/docs/route-matrix/#pricing
+const MAX_PAIRS_PER_REQUEST = 1000; // sources × targets in one regular API call
+const MAX_RETRIES_ON_429 = 3;
+
+// Credits of the current run, counted from the requests that succeeded
+let creditUsage = { requests: 0, matrixCredits: 0, distanceCredits: 0 };
+
 let lastRouteMatrixResponse = null;
 let isProcessing = false;
 let matrixValueMode = "time";
@@ -121,14 +128,15 @@ async function calculateBigMatrices() {
     : getOptimalChunkCounts(
       matrixApiRequestData.sources.length,
       matrixApiRequestData.targets.length,
-      1000
+      MAX_PAIRS_PER_REQUEST
     );
-  if (apiRequestRows * apiRequestCols > 1000) {
-    apiRequestCols = Math.max(1, Math.floor(1000 / apiRequestRows));
+  if (apiRequestRows * apiRequestCols > MAX_PAIRS_PER_REQUEST) {
+    apiRequestCols = Math.max(1, Math.floor(MAX_PAIRS_PER_REQUEST / apiRequestRows));
   }
   const totalSteps = Math.ceil(matrixApiRequestData.sources.length / apiRequestRows)
     * Math.ceil(matrixApiRequestData.targets.length / apiRequestCols);
-  
+  creditUsage = { requests: 0, matrixCredits: 0, distanceCredits: 0 };
+
   try {
     const matrixResponse = await processLargeMatrixSequential(
       matrixApiRequestData,
@@ -144,7 +152,8 @@ async function calculateBigMatrices() {
 
     lastRouteMatrixResponse = matrixResponse;
     syncDownloadResultsButton();
-    processingStatusElement.textContent = `Processing completed. API matrix size: ${apiRequestRows} x ${apiRequestCols}.`;
+    processingStatusElement.textContent =
+      `Processing completed. API matrix size: ${apiRequestRows} x ${apiRequestCols}. ${formatCreditUsage()}`;
     return matrixResponse;
   } catch (error) {
     console.error(error);
@@ -598,7 +607,15 @@ function clearApiLog() {
  * @param {{sourceIndexStart:number, targetIndexStart:number, errorMessage:string}} errorProgress Error metadata.
  */
 function appendMatrixApiErrorLog(errorProgress) {
-  const nextLine = `[${new Date().toISOString()}] Step failed at sourceIndexStart=${errorProgress.sourceIndexStart}, targetIndexStart=${errorProgress.targetIndexStart}: ${errorProgress.errorMessage}`;
+  appendApiLogLine(`Step at sourceIndexStart=${errorProgress.sourceIndexStart}, targetIndexStart=${errorProgress.targetIndexStart}: ${errorProgress.errorMessage}`);
+}
+
+/**
+ * Append one line to the API log panel.
+ * @param {string} message Log message.
+ */
+function appendApiLogLine(message) {
+  const nextLine = `[${new Date().toISOString()}] ${message}`;
   if (apiLogOutputElement.textContent === "No API errors.") {
     apiLogOutputElement.textContent = nextLine;
   } else {
@@ -651,7 +668,8 @@ function downloadRouteMatrixResultsAsJson() {
  */
 function handleMatrixStepProgress(stepProgress, totalSteps, apiRequestRows, apiRequestCols) {
   const processedSteps = Number(stepProgress.processedSteps || 0);
-  processingStatusElement.textContent = `Processed API calls: ${processedSteps} / ${Number(totalSteps || 0)}. API matrix size: ${apiRequestRows} x ${apiRequestCols}.`;
+  processingStatusElement.textContent =
+    `Processed steps: ${processedSteps} / ${Number(totalSteps || 0)}. API matrix size: ${apiRequestRows} x ${apiRequestCols}. ${formatCreditUsage()}`;
 
   const sourceIndexStart = Number(stepProgress.sourceIndexStart || 0);
   const targetIndexStart = Number(stepProgress.targetIndexStart || 0);
@@ -777,25 +795,12 @@ async function processLargeMatrixSequential(
 
     for (let targetIndexStart = 0; targetIndexStart < colCount; targetIndexStart += apiRequestCols) {
       const stepTargets = targets.slice(targetIndexStart, targetIndexStart + apiRequestCols);
-      let stepSourcesToTargets;
-      try {
-        // One Geoapify Route Matrix API call for the current step.
-        stepSourcesToTargets = await callGeoapifyRouteMatrixApiSourcesToTargets(
-          stepSources,
-          stepTargets,
-          mode,
-          units
-        );
-      } catch (error) {
+      // One step = one API call, or several when its distances add up to more than the limit
+      const stepSourcesToTargets = await calculateStep(stepSources, stepTargets, mode, units, (errorMessage) => {
         if (typeof onError === "function") {
-          onError({
-            sourceIndexStart,
-            targetIndexStart,
-            errorMessage: error.message,
-          });
+          onError({ sourceIndexStart, targetIndexStart, errorMessage });
         }
-        stepSourcesToTargets = stepSources.map(() => stepTargets.map(() => ({})));
-      }
+      });
 
       // Copy current step results into the final matrix output.
       for (let localSourceIndex = 0; localSourceIndex < stepSourcesToTargets.length; localSourceIndex += 1) {
@@ -831,6 +836,43 @@ async function processLargeMatrixSequential(
 }
 
 /**
+ * Calculate one step. A regular API call accepts at most 300,000 km as the sum of all
+ * source–target distances (https://apidocs.geoapify.com/docs/route-matrix/#pricing). When a step is
+ * over that limit, the API answers 400 "Too long sum distance": split the step in two and try both halves.
+ * @param {Array} stepSources Source points of the step.
+ * @param {Array} stepTargets Target points of the step.
+ * @param {string} mode Routing mode.
+ * @param {string} units Distance units.
+ * @param {(errorMessage:string) => void} onError Called for every part that fails.
+ * @returns {Promise<any[][]>} sources_to_targets of the step; failed cells are empty objects.
+ */
+async function calculateStep(stepSources, stepTargets, mode, units, onError) {
+  try {
+    return await callGeoapifyRouteMatrixApiSourcesToTargets(stepSources, stepTargets, mode, units);
+  } catch (error) {
+    const canSplit = stepSources.length > 1 || stepTargets.length > 1;
+    if (error.status === 400 && /Too long sum distance/i.test(error.message) && canSplit) {
+      onError(`Distance limit exceeded for ${stepSources.length} x ${stepTargets.length}: splitting the step in two.`);
+
+      // Split the longer side, calculate both halves, and put the rows back together
+      if (stepTargets.length >= stepSources.length) {
+        const half = Math.ceil(stepTargets.length / 2);
+        const left = await calculateStep(stepSources, stepTargets.slice(0, half), mode, units, onError);
+        const right = await calculateStep(stepSources, stepTargets.slice(half), mode, units, onError);
+        return left.map((row, i) => row.concat(right[i]));
+      }
+      const half = Math.ceil(stepSources.length / 2);
+      const top = await calculateStep(stepSources.slice(0, half), stepTargets, mode, units, onError);
+      const bottom = await calculateStep(stepSources.slice(half), stepTargets, mode, units, onError);
+      return top.concat(bottom);
+    }
+
+    onError(error.message);
+    return stepSources.map(() => stepTargets.map(() => ({})));
+  }
+}
+
+/**
  * Call Geoapify Route Matrix API for one source/target step and return sources_to_targets.
  * @param {Array} sources Source points for one step.
  * @param {Array} targets Target points for one step.
@@ -857,15 +899,30 @@ async function callGeoapifyRouteMatrixApiSourcesToTargets(
   };
 
   const requestUrl = `${ROUTE_MATRIX_API_URL}?apiKey=${encodeURIComponent(apiKey)}`;
-  const response = await fetch(requestUrl, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(requestBody),
-  });
+
+  // HTTP 429 means too many requests for the plan's rate limit: wait and try again, a few times.
+  // Use the Retry-After header when the response has one, otherwise wait 1 s, 2 s, 4 s.
+  let response;
+  for (let attempt = 0; ; attempt += 1) {
+    response = await fetch(requestUrl, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(requestBody),
+    });
+    if (response.status !== 429 || attempt >= MAX_RETRIES_ON_429) {
+      break;
+    }
+    const retryAfterSeconds = Number(response.headers.get("Retry-After"));
+    const waitMs = retryAfterSeconds > 0 ? retryAfterSeconds * 1000 : 1000 * 2 ** attempt;
+    appendApiLogLine(`HTTP 429 (too many requests): retry ${attempt + 1} of ${MAX_RETRIES_ON_429} in ${waitMs / 1000} s.`);
+    await new Promise((resolve) => setTimeout(resolve, waitMs));
+  }
   const responseText = await response.text();
 
   if (!response.ok) {
-    throw new Error(`Route Matrix API request failed (${response.status}): ${responseText}`);
+    const error = new Error(`Route Matrix API request failed (${response.status}): ${responseText}`);
+    error.status = response.status;
+    throw error;
   }
 
   let responseData;
@@ -879,6 +936,7 @@ async function callGeoapifyRouteMatrixApiSourcesToTargets(
     throw new Error("Route Matrix API response does not contain 'sources_to_targets'.");
   }
 
+  countCredits(responseData.sources_to_targets, units);
   return responseData.sources_to_targets;
 }
 
@@ -912,4 +970,36 @@ function getOptimalChunkCounts(sourcesCount, targetsCount, maxMatrixElements = 1
     }
   }
   return { apiRequestRows: best.apiRequestRows, apiRequestCols: best.apiRequestCols };
+}
+
+/**
+ * Add the credits of one successful request, as the Route Matrix pricing describes them:
+ * - matrix: max(sources, targets) × min(sources, targets, 10);
+ * - distance surcharge: 1 credit for every full 500 km of each returned distance.
+ * Avoid options and Batch API priority change the price too; this sample uses neither.
+ * @param {any[][]} sourcesToTargets sources_to_targets of the response.
+ * @param {string} units "metric" (meters) or "imperial" (miles).
+ */
+function countCredits(sourcesToTargets, units) {
+  const rows = sourcesToTargets.length;
+  const cols = rows ? sourcesToTargets[0].length : 0;
+  creditUsage.requests += 1;
+  creditUsage.matrixCredits += Math.max(rows, cols) * Math.min(rows, cols, 10);
+
+  const metersPerUnit = units === "imperial" ? 1609.344 : 1;
+  for (const row of sourcesToTargets) {
+    for (const cell of row) {
+      if (typeof cell?.distance === "number") {
+        creditUsage.distanceCredits += Math.floor((cell.distance * metersPerUnit) / 500000);
+      }
+    }
+  }
+}
+
+/**
+ * @returns {string} Credits counted so far, for the status line.
+ */
+function formatCreditUsage() {
+  const { requests, matrixCredits, distanceCredits } = creditUsage;
+  return `Credits: ${matrixCredits} for ${requests} request(s) + ${distanceCredits} distance surcharge = ${matrixCredits + distanceCredits}.`;
 }

@@ -42,6 +42,7 @@ This folder contains focused examples for MapLibre GL JS, Leaflet, OpenLayers, a
 | <img src="https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/d3-geo-projection-switcher/screenshots/d3-geo-projection-switcher-equal-earth-screenshot.png" alt="D3 Geo projection explorer displaying country boundaries in the Equal Earth projection" width="220"> | D3 Geo Projection Explorer | Compare cartographic projections and show Geoapify raster tiles in Mercator. | [Open example](./d3-geo-projection-switcher/) |
 | <img src="https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/maplibre-custom-markers-popups-with-geoapify-place-details/screenshots/maplibre-custom-markers-popups-with-geoapify-place-details-screenshot.png" alt="MapLibre custom markers and place-detail popups" width="220"> | Custom Markers and Popups | Display richer place details in MapLibre popups. | [Open example](./maplibre-custom-markers-popups-with-geoapify-place-details/) |
 | <img src="https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/bbox-width-height-calculator-in-web-mercator-maplibre-geoapify/screenshots/bbox-width-height-calculator-in-web-mercator-maplibre-geoapify-screenshot.png" alt="Web Mercator bounding-box width and height calculator" width="220"> | Bounding Box Calculator | Calculate bounding-box dimensions in Web Mercator. | [Open example](./bbox-width-height-calculator-in-web-mercator-maplibre-geoapify/) |
+| <img src="https://raw.githubusercontent.com/geoapify/geoapify-quickstart-examples/main/maps/static-map-url-builder-leaflet/screenshots/static-map-url-builder-leaflet-screenshot.png" alt="Static map URL builder with numbered markers, an image frame on a Leaflet map and a preview of the generated static map" width="220"> | Static Map URL Builder | Frame a map, add numbered markers, switch PNG/JPEG, copy the Static Maps API URL and preview the image with its file size. | [Open example](./static-map-url-builder-leaflet/) |
 
 ### Mobile apps
 
@@ -57,8 +58,9 @@ The D3 Geo example requires a key for its Mercator raster tiles; its other proje
 
 | Name | Description | Documentation | Used In This Example |
 |------|-------------|---------------|----------------------|
+| Geoapify Static Maps API | Generates map images with markers and geometries from one URL. | [Static Maps docs](https://apidocs.geoapify.com/docs/maps/static/) | Static Map URL Builder |
 | Geoapify Map Tiles API | Provides raster tiles and MapLibre-compatible vector styles. | [Map Tiles docs](https://apidocs.geoapify.com/docs/maps/map-tiles/) | Basemap examples and the OpenLayers and D3 projection switchers |
-| Geoapify Marker Icon API | Generates configurable map marker images. | [Marker Icon docs](https://apidocs.geoapify.com/docs/icon/) | Leaflet Priority Markers, Marker Shadows and Anchors (Leaflet, MapLibre GL, OpenLayers), OpenLayers Markers with Popups |
+| Geoapify Marker Icon API | Generates configurable map marker images. | [Marker Icon docs](https://apidocs.geoapify.com/docs/icon/) | Leaflet Priority Markers, Marker Shadows and Anchors (Leaflet, MapLibre GL, OpenLayers), OpenLayers Markers with Popups, Static Map URL Builder |
 | Geoapify Isoline API | Calculates the area reachable within a time or distance. | [Isoline docs](https://apidocs.geoapify.com/docs/isolines/) | OpenLayers GeoJSON Isochrones |
 | Geoapify Place Details API | Returns details for a selected place. | [Place Details docs](https://apidocs.geoapify.com/docs/place-details/) | Custom Markers and Popups |
 | MapLibre GL JS | Renders interactive WebGL vector maps. | [MapLibre GL JS docs](https://maplibre.org/maplibre-gl-js/docs/) | MapLibre examples and Leaflet vector tiles |

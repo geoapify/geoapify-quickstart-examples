@@ -1,3 +1,6 @@
+// MapLibre GL JS 6: an ES module, mapped to the CDN file by the import map in index.html
+import * as maplibregl from "maplibre-gl";
+
 /* Demo API key for quickstart only.
    Register for your own free API key at https://myprojects.geoapify.com/.
    Benefits: usage analytics, project-level limits, and reliable access for production use.

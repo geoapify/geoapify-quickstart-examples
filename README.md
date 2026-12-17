@@ -35,7 +35,7 @@ Note: In rare cases, browser policies or extensions can restrict `file://` acces
 
 ## 📦 Examples by Category
 
-### 🗺️ Maps (26 examples)
+### 🗺️ Maps (27 examples)
 
 Map setup, tiles, visualization fundamentals, and utility demos.
 
@@ -67,6 +67,7 @@ Map setup, tiles, visualization fundamentals, and utility demos.
 | [D3 Geo Projection Explorer](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/d3-geo-projection-switcher) | Compare cylindrical, pseudocylindrical, and polyhedral world projections with a Mercator raster basemap | D3 Geo | Map Tiles |
 | [Custom Markers & Popups](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/maplibre-custom-markers-popups-with-geoapify-place-details) | Rich place details in popups | MapLibre GL | Places API |
 | [BBox Calculator](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/bbox-width-height-calculator-in-web-mercator-maplibre-geoapify) | Calculate bounding box dimensions | MapLibre GL | Map Tiles |
+| [Static Map URL Builder](https://github.com/geoapify/geoapify-quickstart-examples/tree/main/maps/static-map-url-builder-leaflet) | Build a Static Maps URL with markers, PNG or JPEG, copy it and preview the image | Leaflet | Static Maps, Marker Icon |
 
 ### 🚗 Routing API (13 examples)
 

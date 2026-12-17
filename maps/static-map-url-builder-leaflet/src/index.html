@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Static Map URL Builder: Add Markers, Switch PNG/JPEG, Copy the Link</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="builder-panel">
+      <h3>Static map URL builder</h3>
+      <p class="hint">Move the map to frame the image. Click inside the frame to add a marker.</p>
+
+      <div class="section-title">
+        Markers <span id="marker-count" class="count"></span>
+        <button id="clear-btn" class="btn-link">Clear</button>
+      </div>
+      <ol id="marker-list" class="marker-list"></ol>
+
+      <label class="field">
+        <span>Marker color</span>
+        <select id="marker-color">
+          <option value="#e53935">Red</option>
+          <option value="#1e88e5">Blue</option>
+          <option value="#43a047">Green</option>
+          <option value="#8e24aa">Purple</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Map style</span>
+        <select id="map-style">
+          <option value="osm-bright">osm-bright</option>
+          <option value="osm-bright-grey">osm-bright-grey</option>
+          <option value="positron">positron</option>
+          <option value="dark-matter">dark-matter</option>
+          <option value="klokantech-basic">klokantech-basic</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Image size</span>
+        <select id="image-size">
+          <option value="600x400">600 × 400</option>
+          <option value="800x500">800 × 500</option>
+          <option value="1200x630">1200 × 630 (social preview)</option>
+          <option value="400x400">400 × 400 (square)</option>
+        </select>
+      </label>
+
+      <label class="checkbox">
+        <input type="checkbox" id="scale-factor" checked>
+        High-density image (<code>scaleFactor=2</code>)
+      </label>
+
+      <div class="field">
+        <span>Format</span>
+        <div class="format-switch">
+          <label><input type="radio" name="format" value="jpeg" checked> JPEG</label>
+          <label><input type="radio" name="format" value="png"> PNG</label>
+        </div>
+      </div>
+
+      <div class="section-title">Static map URL <span id="url-length" class="count"></span></div>
+      <textarea id="map-url" readonly rows="6"></textarea>
+      <div class="buttons">
+        <button id="copy-btn" class="btn-primary">Copy URL</button>
+        <button id="preview-btn" class="btn-secondary">Preview image</button>
+      </div>
+      <p id="url-note" class="note"></p>
+    </div>
+
+    <div id="map"></div>
+    <div id="frame" class="image-frame"></div>
+
+    <div id="preview" class="preview" hidden>
+      <button id="preview-close" class="preview-close" title="Close">×</button>
+      <img id="preview-img" alt="Static map image generated from the URL">
+      <p id="preview-info" class="preview-info"></p>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

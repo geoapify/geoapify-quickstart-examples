@@ -4,8 +4,8 @@ Process large Geoapify Route Matrix inputs by splitting them into smaller API re
 
 ## Quick Summary
 
-- Problem: Large source/target matrices can exceed per-request limits. For example, Geoapify Route Matrix API allows up to `1000` matrix elements (`sources x targets`) per request. This limit helps keep request execution predictable, prevents extremely heavy single calls, and supports stable API performance for all users.
-- Solution: Split one large matrix into multiple smaller sub-matrices (`rows x cols`), request each sub-matrix sequentially, and merge all partial responses back into one final matrix.
+- Problem: Large source/target matrices exceed the per-request limits of the Geoapify Route Matrix API: up to `1000` pairs (`sources x targets`) and a sum of all source–target distances up to 300,000 km per regular call. Busy runs can also hit the plan's rate limit (HTTP 429).
+- Solution: Split one large matrix into multiple smaller sub-matrices (`rows x cols`), request each sub-matrix sequentially, and merge all partial responses back into one final matrix. A step over the distance limit is split again; a 429 response is retried after a pause.
 - Stack: HTML, CSS, JavaScript.
 - APIs: [Geoapify Route Matrix API](https://www.geoapify.com/route-matrix-api/).
 
@@ -18,7 +18,10 @@ Process large Geoapify Route Matrix inputs by splitting them into smaller API re
   - fixed (`10x10`, `20x30`)
   - custom
 - Sequential step-by-step matrix processing
-- Progress status (`processed / total API calls`) with active API matrix size
+- Progress status (`processed / total steps`) with active API matrix size and the credits so far
+- Retry on HTTP 429 (too many requests): up to 3 times, after `Retry-After` or 1 s, 2 s, 4 s
+- Automatic split of a step whose distances add up to more than 300,000 km (HTTP 400 "Too long sum distance")
+- Credit count of the run: matrix credits plus the distance surcharge
 - Error logging without stopping the full run
 - Matrix cell view switch (`time (s)` / `distance (m)`)
 - Cell click-to-copy payload:
@@ -69,6 +72,27 @@ How it works in this sample:
 - Sums request costs using the formula above
 - Selects the combination with minimal total cost (and prefers larger step area on ties)
 
+## Limits and Credits
+
+From the [Route Matrix docs](https://apidocs.geoapify.com/docs/route-matrix/#pricing):
+
+| Limit | Regular API call | Batch API call |
+|-------|------------------|----------------|
+| Matrix size (`sources x targets`) | Up to 1000 pairs | Up to 2000 pairs |
+| Sum of all source–target distances | 300,000 km | 1,000,000 km |
+
+A request over a limit returns `400 Bad Request` with an explanation. For the distance limit the message starts with `Too long sum distance`, and the sample then splits the step in two and requests both halves.
+
+Credits of one request:
+
+- **Matrix:** `max(sources, targets) × min(sources, targets, 10)`
+- **Distance surcharge:** `floor(distance / 500000)` for every returned distance in meters: 1 credit per full 500 km
+- `avoid` options and the Batch API `priority` change the price too; this sample uses neither.
+
+Example from a live request: 2 sources in New York × 2 targets in Chicago, about 1,275 km each. Matrix: `max(2, 2) × min(2, 2, 10) = 4` credits. Distance surcharge: `floor(1275 / 500) = 2` credits per pair, 8 in total. The request costs 12 credits, and the sample shows `Credits: 4 for 1 request(s) + 8 distance surcharge = 12.`
+
+The `optimal` step size minimizes the matrix credits. The distance surcharge doesn't depend on the step size: it depends only on the distances, so it is the same however the matrix is split.
+
 ## Project Structure
 
 | File | Purpose |
@@ -87,7 +111,7 @@ What it does:
 
 - Creates a final response skeleton in Route Matrix API response format
 - Splits large input into `apiRequestRows x apiRequestCols` sub-matrices
-- Sends each sub-matrix request sequentially (`await` in nested loops)
+- Sends each sub-matrix request sequentially (`await` in nested loops), through `calculateStep(...)`, which splits a step over the distance limit
 - Merges each partial response into the final matrix
 - Calls `onStepProcessed(...)` for UI progress updates
 - Calls `onError(...)` for per-step API errors without stopping the full process
@@ -111,25 +135,12 @@ async function processLargeMatrixSequential(
 
     for (let targetIndexStart = 0; targetIndexStart < colCount; targetIndexStart += apiRequestCols) {
       const stepTargets = targets.slice(targetIndexStart, targetIndexStart + apiRequestCols);
-      let stepSourcesToTargets;
-
-      try {
-        stepSourcesToTargets = await callGeoapifyRouteMatrixApiSourcesToTargets(
-          stepSources,
-          stepTargets,
-          mode,
-          units
-        );
-      } catch (error) {
+      // One step = one API call, or several when its distances add up to more than the limit
+      const stepSourcesToTargets = await calculateStep(stepSources, stepTargets, mode, units, (errorMessage) => {
         if (typeof onError === "function") {
-          onError({
-            sourceIndexStart,
-            targetIndexStart,
-            errorMessage: error.message,
-          });
+          onError({ sourceIndexStart, targetIndexStart, errorMessage });
         }
-        stepSourcesToTargets = stepSources.map(() => stepTargets.map(() => ({})));
-      }
+      });
 
       for (let localSourceIndex = 0; localSourceIndex < stepSourcesToTargets.length; localSourceIndex += 1) {
         const row = stepSourcesToTargets[localSourceIndex];
@@ -208,10 +219,12 @@ What it does:
 
 - Builds request payload from source/target points
 - Sends `POST` request to `https://api.geoapify.com/v1/routematrix`
-- Validates HTTP status and throws detailed errors when request fails
+- Retries HTTP 429 responses up to 3 times, after `Retry-After` or 1 s, 2 s, 4 s
+- Validates HTTP status and throws detailed errors (with `error.status`) when the request fails
+- Counts the credits of the request (see sample 4)
 - Parses JSON response
 - Validates `sources_to_targets` shape before returning
-- Returns only `sources_to_targets` for merge logic in sample `1`
+- Returns only `sources_to_targets` for merge logic in sample 1
 
 > Note:
 > Geoapify Route Matrix API supports additional request parameters and options.
@@ -235,15 +248,28 @@ async function callGeoapifyRouteMatrixApiSourcesToTargets(
   };
 
   const requestUrl = `${ROUTE_MATRIX_API_URL}?apiKey=${encodeURIComponent(apiKey)}`;
-  const response = await fetch(requestUrl, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(requestBody),
-  });
+
+  // HTTP 429: too many requests for the plan's rate limit. Wait and try again, a few times.
+  let response;
+  for (let attempt = 0; ; attempt += 1) {
+    response = await fetch(requestUrl, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(requestBody),
+    });
+    if (response.status !== 429 || attempt >= MAX_RETRIES_ON_429) {
+      break;
+    }
+    const retryAfterSeconds = Number(response.headers.get("Retry-After"));
+    const waitMs = retryAfterSeconds > 0 ? retryAfterSeconds * 1000 : 1000 * 2 ** attempt; // 1 s, 2 s, 4 s
+    await new Promise((resolve) => setTimeout(resolve, waitMs));
+  }
   const responseText = await response.text();
 
   if (!response.ok) {
-    throw new Error(`Route Matrix API request failed (${response.status}): ${responseText}`);
+    const error = new Error(`Route Matrix API request failed (${response.status}): ${responseText}`);
+    error.status = response.status;
+    throw error;
   }
 
   const responseData = JSON.parse(responseText);
@@ -251,11 +277,65 @@ async function callGeoapifyRouteMatrixApiSourcesToTargets(
     throw new Error("Route Matrix API response does not contain 'sources_to_targets'.");
   }
 
+  countCredits(responseData.sources_to_targets, units);
   return responseData.sources_to_targets;
 }
 ```
 
-### 3. Find Optimal Matrix Step Size
+### 3. Split a Step over the Distance Limit
+
+A regular call accepts at most 300,000 km as the sum of all source–target distances. Over that, the API answers `400` with a message like `Too long sum distance. Sum distance of all possible routes should not exceed 300000000 meters for a regular API call…`. `calculateStep(...)` then splits the longer side of the step in two, calculates both halves (splitting again if needed), and joins the rows back together:
+
+```js
+async function calculateStep(stepSources, stepTargets, mode, units, onError) {
+  try {
+    return await callGeoapifyRouteMatrixApiSourcesToTargets(stepSources, stepTargets, mode, units);
+  } catch (error) {
+    const canSplit = stepSources.length > 1 || stepTargets.length > 1;
+    if (error.status === 400 && /Too long sum distance/i.test(error.message) && canSplit) {
+      onError(`Distance limit exceeded for ${stepSources.length} x ${stepTargets.length}: splitting the step in two.`);
+
+      if (stepTargets.length >= stepSources.length) {
+        const half = Math.ceil(stepTargets.length / 2);
+        const left = await calculateStep(stepSources, stepTargets.slice(0, half), mode, units, onError);
+        const right = await calculateStep(stepSources, stepTargets.slice(half), mode, units, onError);
+        return left.map((row, i) => row.concat(right[i]));
+      }
+      const half = Math.ceil(stepSources.length / 2);
+      const top = await calculateStep(stepSources.slice(0, half), stepTargets, mode, units, onError);
+      const bottom = await calculateStep(stepSources.slice(half), stepTargets, mode, units, onError);
+      return top.concat(bottom);
+    }
+
+    onError(error.message);
+    return stepSources.map(() => stepTargets.map(() => ({})));
+  }
+}
+```
+
+### 4. Count the Credits
+
+Each successful request adds its matrix credits and the distance surcharge of the distances it returned:
+
+```js
+function countCredits(sourcesToTargets, units) {
+  const rows = sourcesToTargets.length;
+  const cols = rows ? sourcesToTargets[0].length : 0;
+  creditUsage.requests += 1;
+  creditUsage.matrixCredits += Math.max(rows, cols) * Math.min(rows, cols, 10);
+
+  const metersPerUnit = units === "imperial" ? 1609.344 : 1;
+  for (const row of sourcesToTargets) {
+    for (const cell of row) {
+      if (typeof cell?.distance === "number") {
+        creditUsage.distanceCredits += Math.floor((cell.distance * metersPerUnit) / 500000); // 1 credit per full 500 km
+      }
+    }
+  }
+}
+```
+
+### 5. Find Optimal Matrix Step Size
 
 This function chooses `apiRequestRows x apiRequestCols` for the `optimal` mode.
 

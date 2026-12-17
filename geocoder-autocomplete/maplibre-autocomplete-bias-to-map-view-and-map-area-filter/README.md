@@ -27,7 +27,13 @@ Make address autocomplete follow the map. In this [MapLibre GL](https://maplibre
 
 ## Quick Start
 
-Open [`src/index.html`](./src/index.html) in your browser. No build step is required.
+The example loads MapLibre GL JS 6 as a JavaScript module, which browsers don't load from `file://`. Start a local server in the example folder:
+
+```bash
+npx serve src
+```
+
+Then open the address that the command prints. No build step is required.
 
 Type a full address such as `500 Pike St`: Seattle results come first. Turn on **Only in this map area** and type `Broadway`: only Broadway East on the visible map is suggested. Pan or zoom the map, and the next search follows it.
 
@@ -39,7 +45,7 @@ This example includes a demo Geoapify API key that can be blocked or restricted 
 
 | File | Purpose |
 |------|---------|
-| `src/index.html` | Map container and the search panel; loads MapLibre GL and the Geocoder Autocomplete library |
+| `src/index.html` | Map container and the search panel; loads the Geocoder Autocomplete library and maps `maplibre-gl` to MapLibre GL JS 6 in an import map |
 | `src/script.js` | Map setup, autocomplete, bias and filter from the map, marker on selection |
 | `src/style.css` | Full-screen map and the floating panel |
 

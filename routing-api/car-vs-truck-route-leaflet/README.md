@@ -168,6 +168,7 @@ How it works:
 
 ## Useful Links
 
+- Tutorial on dev.to: [Cars Take the Parkway, Trucks Can't: Compare Car and Truck Routes in JavaScript](https://dev.to/geoapify-maps-api/cars-take-the-parkway-trucks-cant-compare-car-and-truck-routes-in-javascript-3o8e)
 - How to choose a truck routing mode by vehicle height and weight: [apidocs.geoapify.com/how-to/routing/choose-truck-routing-mode/](https://apidocs.geoapify.com/how-to/routing/choose-truck-routing-mode/)
 - Geoapify API documentation: [https://apidocs.geoapify.com/](https://apidocs.geoapify.com/)
 - Geoapify pricing and credits: [https://www.geoapify.com/pricing/](https://www.geoapify.com/pricing/)
