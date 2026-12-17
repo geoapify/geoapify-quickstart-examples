@@ -146,6 +146,7 @@ previewImg.src = URL.createObjectURL(blob);
 
 ## Useful Links
 
+- Tutorial on dev.to: [A Map Image from One URL: Build a Static Map Link Builder in JavaScript](https://dev.to/geoapify-maps-api/a-map-image-from-one-url-build-a-static-map-link-builder-in-javascript-4j1f)
 - How to add markers to a static map: [apidocs.geoapify.com/how-to/maps/add-static-map-markers/](https://apidocs.geoapify.com/how-to/maps/add-static-map-markers/)
 - How to choose PNG or JPEG for a static map: [apidocs.geoapify.com/how-to/maps/choose-static-map-image-format/](https://apidocs.geoapify.com/how-to/maps/choose-static-map-image-format/)
 - Geoapify API documentation: [https://apidocs.geoapify.com/](https://apidocs.geoapify.com/)

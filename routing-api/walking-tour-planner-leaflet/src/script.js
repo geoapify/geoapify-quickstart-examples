@@ -143,14 +143,34 @@ function clearRoute() {
 }
 
 // Numbered stops from the Marker Icon API: https://apidocs.geoapify.com/docs/icon/
+const ICON_URL = "https://api.geoapify.com/v2/icon";
+const ICON_STYLE = `type=circle&color=${encodeURIComponent(ROUTE_COLOR)}&contentColor=%23ffffff&noWhiteCircle&strokeColor=%23ffffff&strokeWidth=3&shadowType=drop&size=40&contentSize=20`;
+
+// The icon image is larger than the 40 px circle: it includes the stroke and the shadow.
+// The Icon-Width, Icon-Height and Icon-Anchor-* headers give its size and anchor in CSS pixels.
+let iconLayout = null;
+
+function loadIconLayout() {
+  return fetch(`${ICON_URL}?${ICON_STYLE}&text=1&apiKey=${yourAPIKey}`, { method: "HEAD" }).then((res) => {
+    iconLayout = {
+      size: [Number(res.headers.get("Icon-Width")), Number(res.headers.get("Icon-Height"))],
+      anchor: [Number(res.headers.get("Icon-Anchor-X")), Number(res.headers.get("Icon-Anchor-Y"))]
+    };
+  });
+}
+
 function renderMarkers() {
   markerLayers.forEach((marker) => map.removeLayer(marker));
+  if (!iconLayout) {
+    markerLayers = [];
+    return; // drawn as soon as the icon size is known
+  }
 
   markerLayers = stops.map((stop, index) => {
     const icon = L.icon({
-      iconUrl: `https://api.geoapify.com/v2/icon?type=circle&color=${encodeURIComponent(ROUTE_COLOR)}&text=${index + 1}&contentColor=%23ffffff&noWhiteCircle&strokeColor=%23ffffff&strokeWidth=3&shadowType=drop&size=40&contentSize=20&scaleFactor=2&apiKey=${yourAPIKey}`,
-      iconSize: [40, 40],
-      iconAnchor: [20, 20]
+      iconUrl: `${ICON_URL}?${ICON_STYLE}&text=${index + 1}&scaleFactor=2&apiKey=${yourAPIKey}`,
+      iconSize: iconLayout.size,
+      iconAnchor: iconLayout.anchor
     });
 
     return L.marker([stop.lat, stop.lon], { icon })
@@ -245,3 +265,4 @@ function formatMiles(miles) {
 renderMarkers();
 renderList();
 buildRoute();
+loadIconLayout().then(renderMarkers);

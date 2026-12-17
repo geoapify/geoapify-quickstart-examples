@@ -58,6 +58,19 @@ map.fitBounds([[points.A.lat, points.A.lon], [points.B.lat, points.B.lon]], { pa
 // ─────────────────────────────────────────────────────────────
 const autocompletes = {};
 const markers = {};
+
+const ICON_URL = "https://api.geoapify.com/v2/icon";
+const ICON_STYLE = "type=circle&color=%23263238&contentColor=%23ffffff&noWhiteCircle&strokeColor=%23ffffff&strokeWidth=3&shadowType=drop&size=40&contentSize=20";
+let iconLayout = null;
+
+// Until the headers arrive, the marker is drawn at 40 px with a centered anchor
+function markerIcon(key) {
+  return L.icon({
+    iconUrl: `${ICON_URL}?${ICON_STYLE}&text=${key}&scaleFactor=2&apiKey=${yourAPIKey}`,
+    iconSize: iconLayout ? iconLayout.size : [40, 40],
+    iconAnchor: iconLayout ? iconLayout.anchor : [20, 20]
+  });
+}
 ["A", "B"].forEach((key) => {
   autocompletes[key] = new autocomplete.GeocoderAutocomplete(
     document.getElementById(`autocomplete-${key}`),
@@ -71,19 +84,24 @@ const markers = {};
     movePoint(key, location.properties.lat, location.properties.lon, true);
   });
 
-  const icon = L.icon({
-    iconUrl: `https://api.geoapify.com/v2/icon?type=circle&color=%23263238&text=${key}&contentColor=%23ffffff&noWhiteCircle&strokeColor=%23ffffff&strokeWidth=3&shadowType=drop&size=40&contentSize=20&scaleFactor=2&apiKey=${yourAPIKey}`,
-    iconSize: [40, 40],
-    iconAnchor: [20, 20]
-  });
-
-  markers[key] = L.marker([points[key].lat, points[key].lon], { icon, draggable: true, zIndexOffset: 1000 })
+  markers[key] = L.marker([points[key].lat, points[key].lon], { icon: markerIcon(key), draggable: true, zIndexOffset: 1000 })
     .addTo(map)
     .on("dragend", (e) => {
       const { lat, lng } = e.target.getLatLng();
       movePoint(key, lat, lng, false);
       fillAddress(key);
     });
+});
+
+// The icon image is larger than the 40 px circle: it includes the stroke and the shadow.
+// The Icon-Width, Icon-Height and Icon-Anchor-* headers give its size and anchor in CSS pixels.
+fetch(`${ICON_URL}?${ICON_STYLE}&text=A&apiKey=${yourAPIKey}`, { method: "HEAD" }).then((res) => {
+  iconLayout = {
+    size: [Number(res.headers.get("Icon-Width")), Number(res.headers.get("Icon-Height"))],
+    anchor: [Number(res.headers.get("Icon-Anchor-X")), Number(res.headers.get("Icon-Anchor-Y"))]
+  };
+  markers.A.setIcon(markerIcon("A"));
+  markers.B.setIcon(markerIcon("B"));
 });
 
 // Clicks set A, then B, then A again
